@@ -1,11 +1,13 @@
-// Fetches live GitHub data for every repo in data/repos.json, then writes data/leaderboard.json and README.md.
+// Fetches live GitHub data for every repo in data/repos.json, then writes data/leaderboard.json, docs/board.svg and README.md.
 // Run with: node scripts/update.mjs   (set GITHUB_TOKEN for 5,000 requests/hour instead of 60)
-import { readFile, writeFile } from "node:fs/promises"
+import { mkdir, readFile, writeFile } from "node:fs/promises"
 import { renderReadme } from "./readme.mjs"
+import { renderBoardSvg } from "./board-svg.mjs"
 
 const REPOS_FILE = new URL("../data/repos.json", import.meta.url)
 const OUT_FILE = new URL("../data/leaderboard.json", import.meta.url)
 const README_FILE = new URL("../README.md", import.meta.url)
+const BOARD_SVG = new URL("../docs/board.svg", import.meta.url)
 // If more than this share of requests fail, keep yesterday's data and fail the run.
 const MAX_FAILURE_SHARE = 0.3
 // Days of daily star counts kept per repo; enough for weekly and monthly trends.
@@ -104,8 +106,10 @@ async function main() {
   const out = { generatedAt: new Date().toISOString(), source: "GitHub REST API", categories }
   await writeFile(OUT_FILE, JSON.stringify(out, null, 2) + "\n")
   console.log(`wrote data/leaderboard.json: ${total - failures.length} live, ${failures.length} failed`)
+  await mkdir(new URL("../docs/", import.meta.url), { recursive: true })
+  await writeFile(BOARD_SVG, renderBoardSvg(out))
   await writeFile(README_FILE, renderReadme(out))
-  console.log("wrote README.md")
+  console.log("wrote docs/board.svg and README.md")
 }
 
 main().catch((err) => {
