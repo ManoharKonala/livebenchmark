@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "update": "node scripts/update.mjs"
+    "refresh": "node scripts/update.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
