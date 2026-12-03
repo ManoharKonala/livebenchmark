@@ -1,54 +1,46 @@
-name: 🤖 Daily Leaderboard Update
+name: Update leaderboard
 
 on:
   schedule:
-    - cron: '0 0 * * *'  # Daily at midnight UTC
-  workflow_dispatch:      # Manual trigger
+    - cron: "0 0 * * *" # every day at 00:00 UTC
+  workflow_dispatch: # run by hand from the Actions tab
   push:
-    branches: [ main ]
-    paths: [ 'scripts/**', '.github/workflows/**' ]
+    branches: [main]
+    paths: ["data/repos.json", "scripts/**", ".github/workflows/update-leaderboard.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-leaderboard
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    
+    timeout-minutes: 10
     steps:
-    - name: 📥 Checkout
-      uses: actions/checkout@v4
-      with:
-        token: ${{ secrets.GITHUB_TOKEN }}
-        
-    - name: 🟢 Setup Node.js
-      uses: actions/setup-node@v4
-      with:
-        node-version: '18'
-        
-    - name: 🔄 Update README
-      run: |
-        echo "🚀 Starting update..."
-        node scripts/update-readme.js
-        echo "✅ Update completed"
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        
-    - name: 📝 Commit changes
-      run: |
-        git config --local user.email "action@github.com"
-        git config --local user.name "🤖 Leaderboard Bot"
-        
-        if [ -n "$(git status --porcelain)" ]; then
-          git add README.md
-          git commit -m "🤖 Daily leaderboard update - $(date +'%Y-%m-%d')"
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # Exits non-zero if too many GitHub requests fail, so a bad run shows up as a failed job
+      # instead of overwriting good data.
+      - name: Fetch repo data and render README
+        run: node scripts/update.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/leaderboard.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "data: refresh leaderboard $(date -u +%Y-%m-%d)"
           git push
-          echo "✅ Changes pushed"
-        else
-          echo "ℹ️ No changes to commit"
-        fi
-        
-    - name: 📊 Summary
-      run: |
-        echo "## 🎉 Update Complete!" >> $GITHUB_STEP_SUMMARY
-        echo "- **Date**: $(date)" >> $GITHUB_STEP_SUMMARY
-        echo "- **Status**: ✅ Success" >> $GITHUB_STEP_SUMMARY
-        echo "- **Next**: Tomorrow at 00:00 UTC" >> $GITHUB_STEP_SUMMARY
