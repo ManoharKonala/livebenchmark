@@ -1,0 +1,52 @@
+{
+  "categories": [
+    {
+      "id": "llm",
+      "title": "LLM Libraries & Runtimes",
+      "repos": [
+        { "repo": "huggingface/transformers", "name": "Transformers" },
+        { "repo": "ollama/ollama", "name": "Ollama" },
+        { "repo": "ggml-org/llama.cpp", "name": "llama.cpp" },
+        { "repo": "vllm-project/vllm", "name": "vLLM" },
+        { "repo": "nomic-ai/gpt4all", "name": "GPT4All" },
+        { "repo": "mudler/LocalAI", "name": "LocalAI" },
+        { "repo": "oobabooga/textgen", "name": "Text Generation WebUI" },
+        { "repo": "zai-org/ChatGLM-6B", "name": "ChatGLM-6B" },
+        { "repo": "lm-sys/FastChat", "name": "FastChat" },
+        { "repo": "tatsu-lab/stanford_alpaca", "name": "Stanford Alpaca" }
+      ]
+    },
+    {
+      "id": "agents",
+      "title": "AI Agents & Frameworks",
+      "repos": [
+        { "repo": "Significant-Gravitas/AutoGPT", "name": "AutoGPT" },
+        { "repo": "langchain-ai/langchain", "name": "LangChain" },
+        { "repo": "FoundationAgents/MetaGPT", "name": "MetaGPT" },
+        { "repo": "microsoft/autogen", "name": "AutoGen" },
+        { "repo": "crewAIInc/crewAI", "name": "CrewAI" },
+        { "repo": "langchain-ai/langgraph", "name": "LangGraph" },
+        { "repo": "reworkd/AgentGPT", "name": "AgentGPT" },
+        { "repo": "microsoft/semantic-kernel", "name": "Semantic Kernel" },
+        { "repo": "yoheinakajima/babyagi", "name": "BabyAGI" },
+        { "repo": "TransformerOptimus/SuperAGI", "name": "SuperAGI" }
+      ]
+    },
+    {
+      "id": "editors",
+      "title": "IDEs & Code Editors",
+      "repos": [
+        { "repo": "microsoft/vscode", "name": "Visual Studio Code" },
+        { "repo": "neovim/neovim", "name": "Neovim" },
+        { "repo": "zed-industries/zed", "name": "Zed" },
+        { "repo": "atom/atom", "name": "Atom" },
+        { "repo": "helix-editor/helix", "name": "Helix" },
+        { "repo": "vim/vim", "name": "Vim" },
+        { "repo": "lapce/lapce", "name": "Lapce" },
+        { "repo": "micro-editor/micro", "name": "Micro" },
+        { "repo": "xi-editor/xi-editor", "name": "Xi Editor" },
+        { "repo": "mawww/kakoune", "name": "Kakoune" }
+      ]
+    }
+  ]
+}
