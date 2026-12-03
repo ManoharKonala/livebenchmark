@@ -103,6 +103,6 @@ Want a repo added or moved? Edit \`data/repos.json\` and open a pull request.
 
 ---
 
-<sub>Built and maintained by [Manohar Konala](https://github.com/ManoharKonala). Star counts come from the GitHub API and say how popular a project is, not how good it is.</sub>
+<sub>Built and maintained by [Manohar Konala](https://github.com/ManoharKonala) · [MIT License](LICENSE). Star counts come from the GitHub API and say how popular a project is, not how good it is.</sub>
 `
 }
