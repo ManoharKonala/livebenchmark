@@ -6,6 +6,8 @@ const REPOS_FILE = new URL("../data/repos.json", import.meta.url)
 const OUT_FILE = new URL("../data/leaderboard.json", import.meta.url)
 // If more than this share of requests fail, keep yesterday's data and fail the run.
 const MAX_FAILURE_SHARE = 0.3
+// Days of daily star counts kept per repo; enough for weekly and monthly trends.
+const HISTORY_DAYS = 90
 
 const headers = {
   Accept: "application/vnd.github+json",
@@ -47,7 +49,11 @@ async function main() {
   const config = await readJson(REPOS_FILE, null)
   if (!config) throw new Error("data/repos.json is missing or invalid")
   const previous = await readJson(OUT_FILE, { categories: [] })
-  const prevByRepo = new Map(previous.categories.flatMap((c) => c.items).map((it) => [it.repo.toLowerCase(), it]))
+  const prevItems = previous.categories.flatMap((c) => c.items)
+  // Match by GitHub's numeric id first, so a renamed repo keeps its history.
+  const prevById = new Map(prevItems.map((it) => [it.id, it]))
+  const prevByRepo = new Map(prevItems.map((it) => [it.repo.toLowerCase(), it]))
+  const today = new Date().toISOString().slice(0, 10)
 
   let total = 0
   const failures = []
@@ -58,17 +64,32 @@ async function main() {
       total++
       try {
         const live = await fetchRepo(repo)
-        items.push({ name, ...live, stale: false })
+        const prev = prevById.get(live.id) ?? prevByRepo.get(repo.toLowerCase())
+        const history = (prev?.history ?? []).filter((h) => h.date !== today)
+        // Change since the most recent earlier day we have, not since an arbitrary guess.
+        const before = history.at(-1)
+        history.push({ date: today, stars: live.stars })
+        items.push({
+          name,
+          ...live,
+          stale: false,
+          starsDelta: before ? live.stars - before.stars : null,
+          deltaSince: before?.date ?? null,
+          prevRank: prev?.rank ?? null,
+          history: history.slice(-HISTORY_DAYS),
+        })
       } catch (err) {
         failures.push(`${repo}: ${err.message}`)
         // Never invent numbers: reuse the last real values, marked stale, or leave the row out.
         const last = prevByRepo.get(repo.toLowerCase())
-        if (last) items.push({ ...last, name, stale: true })
+        if (last) items.push({ ...last, name, stale: true, starsDelta: null, deltaSince: null, prevRank: last.rank })
       }
     }
     items.sort((a, b) => b.stars - a.stars)
     items.forEach((it, i) => {
       it.rank = i + 1
+      // Positive means the repo climbed since the last run.
+      it.rankDelta = it.prevRank == null ? null : it.prevRank - it.rank
     })
     categories.push({ id: cat.id, title: cat.title, items })
   }
