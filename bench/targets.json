@@ -1,0 +1,28 @@
+{
+  "packages": [
+    { "repo": "huggingface/transformers", "pip": "transformers", "module": "transformers" },
+    { "repo": "vllm-project/vllm", "pip": "vllm", "module": "vllm" },
+    { "repo": "nomic-ai/gpt4all", "pip": "gpt4all", "module": "gpt4all" },
+    { "repo": "lm-sys/FastChat", "pip": "fschat", "module": "fastchat" },
+    { "repo": "langchain-ai/langchain", "pip": "langchain", "module": "langchain" },
+    { "repo": "FoundationAgents/MetaGPT", "pip": "metagpt", "module": "metagpt" },
+    { "repo": "microsoft/autogen", "pip": "autogen-agentchat", "module": "autogen_agentchat" },
+    { "repo": "crewAIInc/crewAI", "pip": "crewai", "module": "crewai" },
+    { "repo": "langchain-ai/langgraph", "pip": "langgraph", "module": "langgraph.graph" },
+    { "repo": "microsoft/semantic-kernel", "pip": "semantic-kernel", "module": "semantic_kernel" },
+    { "repo": "yoheinakajima/babyagi", "pip": "babyagi", "module": "babyagi" }
+  ],
+  "programs": [
+    { "repo": "ollama/ollama", "asset": "^ollama-linux-amd64\\.(tgz|tar\\.zst)$", "binary": "ollama", "args": ["--version"] },
+    { "repo": "ggml-org/llama.cpp", "asset": "^llama-.*-bin-ubuntu-x64\\.(zip|tar\\.gz)$", "binary": "llama-cli", "args": ["--version"] }
+  ],
+  "notMeasured": {
+    "Significant-Gravitas/AutoGPT": "A full application run with Docker, not an installable library",
+    "reworkd/AgentGPT": "A full application run with Docker, not an installable library",
+    "TransformerOptimus/SuperAGI": "A full application run with Docker, not an installable library",
+    "oobabooga/textgen": "An application that downloads its own backends when it starts",
+    "mudler/LocalAI": "An application that downloads its own backends when it starts",
+    "zai-org/ChatGLM-6B": "A model repo, not a tool to install",
+    "tatsu-lab/stanford_alpaca": "A research repo, not a tool to install"
+  }
+}
