@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://v0-github-leaderboard-repo.vercel.app"><img src="docs/board.svg" alt="LiveBenchmark board: the top five repos in each category by GitHub stars, updated 2026-12-03 17:35 UTC" width="100%"></a>
+<a href="https://v0-github-leaderboard-repo.vercel.app"><img src="docs/board.svg" alt="LiveBenchmark board: the top five repos in each category by GitHub stars, updated 2026-12-03 17:38 UTC" width="100%"></a>
 
 <a href="https://v0-github-leaderboard-repo.vercel.app"><img alt="Open the live board" src="https://img.shields.io/badge/live%20board-open-ffd21f?style=flat-square&labelColor=0b0c0e"></a>
 <a href="https://github.com/ManoharKonala/livebenchmark/actions/workflows/update-leaderboard.yml"><img alt="Daily update status" src="https://github.com/ManoharKonala/livebenchmark/actions/workflows/update-leaderboard.yml/badge.svg"></a>
@@ -17,14 +17,14 @@ the [website](https://v0-github-leaderboard-repo.vercel.app) then update themsel
 
 ## The full boards
 
-<sub>Last updated 2026-12-03 17:35 UTC. Change = stars gained since the previous snapshot. Move = places gained or lost since the last run. Last push = the most recent push to the repo.</sub>
+<sub>Last updated 2026-12-03 17:38 UTC. Change = stars gained since the previous snapshot. Move = places gained or lost since the last run. Last push = the most recent push to the repo.</sub>
 
 <details open>
-<summary><b>→ LLM Libraries & Runtimes</b> · 10 repos · led by Ollama with 189,001 stars</summary>
+<summary><b>→ LLM Libraries & Runtimes</b> · 10 repos · led by Ollama with 189,002 stars</summary>
 
 | # | Move | Project | Stars | Change | Last push |
 |--:|:--:|---|--:|--:|--:|
-| 1 | – | **[Ollama](https://github.com/ollama/ollama)**<br><sub>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…</sub> | 189,001 | – | today |
+| 1 | – | **[Ollama](https://github.com/ollama/ollama)**<br><sub>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…</sub> | 189,002 | – | today |
 | 2 | – | **[Transformers](https://github.com/huggingface/transformers)**<br><sub>🤗 Transformers: the model-definition framework for state-of-the-art machine learning mod…</sub> | 169,579 | – | today |
 | 3 | – | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br><sub>LLM inference in C/C++</sub> | 137,134 | – | today |
 | 4 | – | **[vLLM](https://github.com/vllm-project/vllm)**<br><sub>A high-throughput and memory-efficient inference and serving engine for LLMs</sub> | 98,125 | – | today |

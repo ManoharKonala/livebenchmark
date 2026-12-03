@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:35:42.121Z",
+  "generatedAt": "2026-12-03T17:38:33.952Z",
   "source": "GitHub REST API",
   "categories": [
     {
@@ -12,7 +12,7 @@
           "repo": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 189001,
+          "stars": 189002,
           "forks": 19365,
           "language": "Go",
           "archived": false,
@@ -24,7 +24,7 @@
           "history": [
             {
               "date": "2026-12-03",
-              "stars": 189001
+              "stars": 189002
             }
           ],
           "rank": 1,
@@ -40,7 +40,7 @@
           "forks": 35379,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T17:33:22Z",
+          "pushedAt": "2026-12-03T17:36:05Z",
           "stale": false,
           "starsDelta": null,
           "deltaSince": null,
@@ -85,7 +85,7 @@
           "url": "https://github.com/vllm-project/vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
           "stars": 98125,
-          "forks": 25676,
+          "forks": 25678,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-12-03T17:32:47Z",
@@ -262,7 +262,7 @@
           "forks": 45806,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T17:35:07Z",
+          "pushedAt": "2026-12-03T17:36:26Z",
           "stale": false,
           "starsDelta": null,
           "deltaSince": null,
@@ -508,7 +508,7 @@
           "forks": 43910,
           "language": "TypeScript",
           "archived": false,
-          "pushedAt": "2026-12-03T17:33:55Z",
+          "pushedAt": "2026-12-03T17:37:56Z",
           "stale": false,
           "starsDelta": null,
           "deltaSince": null,
