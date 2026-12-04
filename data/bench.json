@@ -1,0 +1,468 @@
+{
+  "updatedAt": "2026-12-04T13:23:19Z",
+  "notMeasured": {
+    "Significant-Gravitas/AutoGPT": "A full application run with Docker, not an installable library",
+    "reworkd/AgentGPT": "A full application run with Docker, not an installable library",
+    "TransformerOptimus/SuperAGI": "A full application run with Docker, not an installable library",
+    "oobabooga/textgen": "An application that downloads its own backends when it starts",
+    "mudler/LocalAI": "An application that downloads its own backends when it starts",
+    "zai-org/ChatGLM-6B": "A model repo, not a tool to install",
+    "tatsu-lab/stanford_alpaca": "A research repo, not a tool to install"
+  },
+  "install": {
+    "kind": "install",
+    "measuredAt": "2026-12-04T13:23:09Z",
+    "runner": {
+      "os": "Linux 7.0.0-1020-azure",
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "cores": 4,
+      "memoryGB": 15.6,
+      "python": "3.11.18",
+      "github": true
+    },
+    "results": [
+      {
+        "repo": "huggingface/transformers",
+        "kind": "package",
+        "name": "transformers",
+        "version": "5.26.0",
+        "installSec": 13.8,
+        "installMB": 262.5,
+        "packages": 33,
+        "importMs": {
+          "median": 484.3,
+          "min": 464.2,
+          "max": 523.3,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "vllm-project/vllm",
+        "kind": "package",
+        "name": "vllm",
+        "version": "0.34.0",
+        "installSec": 168.9,
+        "installMB": 9332.9,
+        "packages": 197,
+        "importMs": {
+          "median": 1242.6,
+          "min": 1238.1,
+          "max": 1266.3,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "nomic-ai/gpt4all",
+        "kind": "package",
+        "name": "gpt4all",
+        "version": "2.8.2",
+        "installSec": 2.6,
+        "installMB": 215.1,
+        "packages": 7,
+        "importMs": {
+          "median": 80.6,
+          "min": 79.6,
+          "max": 82.4,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "lm-sys/FastChat",
+        "kind": "package",
+        "name": "fschat",
+        "version": "0.2.36",
+        "installSec": 14.0,
+        "installMB": 141.7,
+        "packages": 47,
+        "importMs": {
+          "median": 0.1,
+          "min": 0.1,
+          "max": 1.7,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "langchain-ai/langchain",
+        "kind": "package",
+        "name": "langchain",
+        "version": "1.5.2",
+        "installSec": 7.1,
+        "installMB": 70.8,
+        "packages": 39,
+        "importMs": {
+          "median": 0.1,
+          "min": 0.0,
+          "max": 0.1,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "FoundationAgents/MetaGPT",
+        "kind": "package",
+        "name": "metagpt",
+        "ok": false,
+        "error": "exit 1: \u2502 exit code: 1 | \u2570\u2500> See above for output. | note: This error originates from a subprocess, and is likely not a problem with pip.",
+        "stale": false
+      },
+      {
+        "repo": "microsoft/autogen",
+        "kind": "package",
+        "name": "autogen-agentchat",
+        "version": "0.7.5",
+        "installSec": 2.9,
+        "installMB": 35.1,
+        "packages": 11,
+        "importMs": {
+          "median": 27.1,
+          "min": 25.1,
+          "max": 29.3,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "crewAIInc/crewAI",
+        "kind": "package",
+        "name": "crewai",
+        "version": "1.15.49",
+        "installSec": 25.8,
+        "installMB": 738.2,
+        "packages": 120,
+        "importMs": {
+          "median": 1664.4,
+          "min": 1620.7,
+          "max": 1822.1,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "langchain-ai/langgraph",
+        "kind": "package",
+        "name": "langgraph",
+        "version": "1.2.25",
+        "installSec": 6.7,
+        "installMB": 69.5,
+        "packages": 38,
+        "importMs": {
+          "median": 443.0,
+          "min": 433.2,
+          "max": 469.6,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "microsoft/semantic-kernel",
+        "kind": "package",
+        "name": "semantic-kernel",
+        "version": "1.47.0",
+        "installSec": 22.2,
+        "installMB": 468.4,
+        "packages": 95,
+        "importMs": {
+          "median": 991.4,
+          "min": 979.3,
+          "max": 1022.3,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "yoheinakajima/babyagi",
+        "kind": "package",
+        "name": "babyagi",
+        "version": "0.1.4",
+        "installSec": 27.7,
+        "installMB": 636.6,
+        "packages": 77,
+        "importMs": {
+          "median": 3232.5,
+          "min": 3103.9,
+          "max": 3279.9,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "ollama/ollama",
+        "kind": "program",
+        "name": "ollama",
+        "version": "v0.40.21",
+        "asset": "ollama-linux-amd64.tar.zst",
+        "downloadMB": 1600.3,
+        "installMB": 2584.9,
+        "startMs": {
+          "median": 8.1,
+          "min": 7.7,
+          "max": 9.2,
+          "n": 5
+        },
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "ggml-org/llama.cpp",
+        "kind": "program",
+        "name": "llama-cli",
+        "ok": false,
+        "error": "RuntimeError: no asset matching ^llama-.*-bin-ubuntu-x64\\.(zip|tar\\.gz)$ in ggml-org/llama.cpp v1.1.1 (has: nightly-tag.txt)",
+        "stale": false
+      }
+    ],
+    "stale": false
+  },
+  "inference": {
+    "kind": "inference",
+    "measuredAt": "2026-12-04T13:19:20Z",
+    "runner": {
+      "os": "Linux 7.0.0-1018-aws",
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "cores": 4,
+      "memoryGB": 15.3,
+      "python": "3.11.18",
+      "github": true
+    },
+    "model": {
+      "name": "Qwen2.5-0.5B-Instruct",
+      "gguf": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "hf": "Qwen/Qwen2.5-0.5B-Instruct"
+    },
+    "settings": {
+      "maxTokens": 128,
+      "temperature": 0,
+      "threads": 4,
+      "context": 2048,
+      "warmup": 1,
+      "runs": 5
+    },
+    "question": "Explain how a CPU cache works, step by step, in about 300 words.",
+    "results": [
+      {
+        "repo": "ggml-org/llama.cpp",
+        "runtime": "llama.cpp",
+        "ok": false,
+        "error": "RuntimeError: no asset matching ^llama-.*-bin-ubuntu-x64\\.(zip|tar\\.gz)$ in ggml-org/llama.cpp v1.1.1 (has: nightly-tag.txt)",
+        "stale": false
+      },
+      {
+        "repo": "ollama/ollama",
+        "runtime": "ollama",
+        "version": "v0.40.21",
+        "format": "GGUF Q4_K_M",
+        "tokensPerSec": {
+          "median": 38.9,
+          "min": 38.4,
+          "max": 39.0,
+          "n": 5
+        },
+        "firstTokenMs": {
+          "median": 157.0,
+          "min": 155.0,
+          "max": 159.0,
+          "n": 5
+        },
+        "tokens": {
+          "median": 128,
+          "min": 128,
+          "max": 128,
+          "n": 5
+        },
+        "peakMemoryMB": 637,
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "nomic-ai/gpt4all",
+        "runtime": "gpt4all",
+        "version": "2.8.2",
+        "format": "GGUF Q4_K_M",
+        "tokensPerSec": {
+          "median": 35.5,
+          "min": 35.3,
+          "max": 35.8,
+          "n": 5
+        },
+        "firstTokenMs": {
+          "median": 735.0,
+          "min": 728.0,
+          "max": 739.0,
+          "n": 5
+        },
+        "tokens": {
+          "median": 128,
+          "min": 128,
+          "max": 128,
+          "n": 5
+        },
+        "peakMemoryMB": 588,
+        "ok": true,
+        "stale": false
+      },
+      {
+        "repo": "huggingface/transformers",
+        "runtime": "transformers",
+        "version": "5.26.0 (torch 2.15.0+cpu)",
+        "format": "safetensors, full precision (float32)",
+        "tokensPerSec": {
+          "median": 13.4,
+          "min": 13.3,
+          "max": 13.5,
+          "n": 5
+        },
+        "firstTokenMs": {
+          "median": 170.0,
+          "min": 166.0,
+          "max": 190.0,
+          "n": 5
+        },
+        "tokens": {
+          "median": 128,
+          "min": 128,
+          "max": 128,
+          "n": 5
+        },
+        "peakMemoryMB": 2399,
+        "ok": true,
+        "stale": false
+      }
+    ],
+    "stale": false
+  },
+  "history": {
+    "install": {
+      "huggingface/transformers": [
+        {
+          "date": "2026-12-04",
+          "version": "5.26.0",
+          "installMB": 262.5,
+          "ms": 484.3
+        }
+      ],
+      "vllm-project/vllm": [
+        {
+          "date": "2026-12-04",
+          "version": "0.34.0",
+          "installMB": 9332.9,
+          "ms": 1242.6
+        }
+      ],
+      "nomic-ai/gpt4all": [
+        {
+          "date": "2026-12-04",
+          "version": "2.8.2",
+          "installMB": 215.1,
+          "ms": 80.6
+        }
+      ],
+      "lm-sys/FastChat": [
+        {
+          "date": "2026-12-04",
+          "version": "0.2.36",
+          "installMB": 141.7,
+          "ms": 0.1
+        }
+      ],
+      "langchain-ai/langchain": [
+        {
+          "date": "2026-12-04",
+          "version": "1.5.2",
+          "installMB": 70.8,
+          "ms": 0.1
+        }
+      ],
+      "microsoft/autogen": [
+        {
+          "date": "2026-12-04",
+          "version": "0.7.5",
+          "installMB": 35.1,
+          "ms": 27.1
+        }
+      ],
+      "crewAIInc/crewAI": [
+        {
+          "date": "2026-12-04",
+          "version": "1.15.49",
+          "installMB": 738.2,
+          "ms": 1664.4
+        }
+      ],
+      "langchain-ai/langgraph": [
+        {
+          "date": "2026-12-04",
+          "version": "1.2.25",
+          "installMB": 69.5,
+          "ms": 443.0
+        }
+      ],
+      "microsoft/semantic-kernel": [
+        {
+          "date": "2026-12-04",
+          "version": "1.47.0",
+          "installMB": 468.4,
+          "ms": 991.4
+        }
+      ],
+      "yoheinakajima/babyagi": [
+        {
+          "date": "2026-12-04",
+          "version": "0.1.4",
+          "installMB": 636.6,
+          "ms": 3232.5
+        }
+      ],
+      "ollama/ollama": [
+        {
+          "date": "2026-12-04",
+          "version": "v0.40.21",
+          "installMB": 2584.9,
+          "ms": 8.1
+        }
+      ]
+    },
+    "inference": {
+      "ollama/ollama": [
+        {
+          "date": "2026-12-04",
+          "version": "v0.40.21",
+          "tokensPerSec": 38.9,
+          "firstTokenMs": 157.0,
+          "peakMemoryMB": 637
+        }
+      ],
+      "nomic-ai/gpt4all": [
+        {
+          "date": "2026-12-04",
+          "version": "2.8.2",
+          "tokensPerSec": 35.5,
+          "firstTokenMs": 735.0,
+          "peakMemoryMB": 588
+        }
+      ],
+      "huggingface/transformers": [
+        {
+          "date": "2026-12-04",
+          "version": "5.26.0 (torch 2.15.0+cpu)",
+          "tokensPerSec": 13.4,
+          "firstTokenMs": 170.0,
+          "peakMemoryMB": 2399
+        }
+      ]
+    }
+  }
+}
