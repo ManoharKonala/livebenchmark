@@ -9,9 +9,9 @@ const text = Barlow_Condensed({ subsets: ["latin"], weight: ["500", "600", "700"
 const mono = JetBrains_Mono({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-mono" })
 
 export const metadata: Metadata = {
-  title: "LiveBenchmark: AI and developer tools by GitHub stars",
+  title: "LiveBenchmark: open-source AI and dev tools, measured nightly",
   description:
-    "Open-source LLM runtimes, AI agent frameworks and code editors, ranked by GitHub stars and refreshed daily.",
+    "Open-source LLM runtimes, AI agent frameworks and code editors, ranked by a nightly health score, with install and CPU inference benchmarks.",
 }
 
 export const viewport: Viewport = {
