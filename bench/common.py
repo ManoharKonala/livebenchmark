@@ -96,14 +96,18 @@ def download(url, dest):
 
 
 def latest_release_asset(repo, pattern):
-    """The newest release's asset whose name matches `pattern`, with the release tag."""
-    rel = github_json(f"https://api.github.com/repos/{repo}/releases/latest")
+    """The newest published release that has an asset matching `pattern`, with its tag.
+
+    Not simply /releases/latest: some projects mark a release without binaries as latest (llama.cpp did).
+    """
     rx = re.compile(pattern)
-    for asset in rel.get("assets", []):
-        if rx.search(asset["name"]):
-            return rel["tag_name"], asset
-    names = ", ".join(a["name"] for a in rel.get("assets", []))
-    raise RuntimeError(f"no asset matching {pattern} in {repo} {rel['tag_name']} (has: {names[:300]})")
+    for rel in github_json(f"https://api.github.com/repos/{repo}/releases?per_page=30"):
+        if rel.get("draft"):
+            continue
+        for asset in rel.get("assets", []):
+            if rx.search(asset["name"]):
+                return rel["tag_name"], asset
+    raise RuntimeError(f"no asset matching {pattern} in the last 30 releases of {repo}")
 
 
 def unpack(archive, dest):
@@ -145,12 +149,16 @@ def make_venv(path, python=sys.executable):
 
 
 def error_text(err):
-    """A short, single-line error for the results file (the full log stays in the workflow run)."""
+    """A short, single-line error for the results file (the full log stays in the workflow run).
+    For a failed command, the lines that name the problem are kept, not just the last few."""
     if isinstance(err, subprocess.CalledProcessError):
-        tail = (err.stderr or err.stdout or b"")
+        tail = err.stderr or err.stdout or b""
         tail = tail.decode(errors="replace") if isinstance(tail, bytes) else tail
-        lines = [l for l in tail.strip().splitlines() if l.strip()]
-        return f"exit {err.returncode}: {' | '.join(lines[-3:])}"[:400]
+        lines = [l.strip() for l in tail.splitlines() if l.strip()]
+        key = re.compile(r"Failed to build|Failed building wheel|No matching distribution|requires a different Python|"
+                         r"ResolutionImpossible|conflict|Error:|error:|ERROR:")
+        picked = [l for l in lines if key.search(l) and "See above" not in l and "originates from a subprocess" not in l]
+        return f"exit {err.returncode}: {' | '.join((picked or lines)[-3:])}"[:400]
     return f"{type(err).__name__}: {err}"[:400]
 
 
