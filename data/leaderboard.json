@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:40:28.012Z",
+  "generatedAt": "2026-12-04T12:53:26.453Z",
   "source": "GitHub REST API",
   "categories": [
     {
@@ -12,19 +12,23 @@
           "repo": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 189016,
-          "forks": 19372,
+          "stars": 189092,
+          "forks": 19384,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-03T23:30:08Z",
+          "pushedAt": "2026-12-04T09:48:48Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 76,
+          "deltaSince": "2026-12-03",
           "prevRank": 1,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 189016
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 189092
             }
           ],
           "rank": 1,
@@ -36,19 +40,23 @@
           "repo": "huggingface/transformers",
           "url": "https://github.com/huggingface/transformers",
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-          "stars": 169588,
-          "forks": 35381,
+          "stars": 169622,
+          "forks": 35391,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T23:31:32Z",
+          "pushedAt": "2026-12-04T12:52:05Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 34,
+          "deltaSince": "2026-12-03",
           "prevRank": 2,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 169588
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 169622
             }
           ],
           "rank": 2,
@@ -60,19 +68,23 @@
           "repo": "ggml-org/llama.cpp",
           "url": "https://github.com/ggml-org/llama.cpp",
           "description": "LLM inference in C/C++",
-          "stars": 137163,
-          "forks": 26472,
+          "stars": 137241,
+          "forks": 26509,
           "language": "C++",
           "archived": false,
-          "pushedAt": "2026-12-03T23:24:40Z",
+          "pushedAt": "2026-12-04T12:41:06Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 78,
+          "deltaSince": "2026-12-03",
           "prevRank": 3,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 137163
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 137241
             }
           ],
           "rank": 3,
@@ -84,19 +96,23 @@
           "repo": "vllm-project/vllm",
           "url": "https://github.com/vllm-project/vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "stars": 98140,
-          "forks": 25692,
+          "stars": 98192,
+          "forks": 25712,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T22:57:37Z",
+          "pushedAt": "2026-12-04T12:51:22Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 52,
+          "deltaSince": "2026-12-03",
           "prevRank": 4,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 98140
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 98192
             }
           ],
           "rank": 4,
@@ -108,19 +124,23 @@
           "repo": "nomic-ai/gpt4all",
           "url": "https://github.com/nomic-ai/gpt4all",
           "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
-          "stars": 77331,
-          "forks": 8260,
+          "stars": 77334,
+          "forks": 8259,
           "language": "C++",
           "archived": false,
           "pushedAt": "2025-05-27T20:05:19Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 3,
+          "deltaSince": "2026-12-03",
           "prevRank": 5,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 77331
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 77334
             }
           ],
           "rank": 5,
@@ -132,19 +152,23 @@
           "repo": "mudler/LocalAI",
           "url": "https://github.com/mudler/LocalAI",
           "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-          "stars": 50679,
-          "forks": 4671,
+          "stars": 50685,
+          "forks": 4670,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-03T23:23:21Z",
+          "pushedAt": "2026-12-04T12:42:38Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 6,
+          "deltaSince": "2026-12-03",
           "prevRank": 6,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 50679
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 50685
             }
           ],
           "rank": 6,
@@ -156,19 +180,23 @@
           "repo": "oobabooga/textgen",
           "url": "https://github.com/oobabooga/textgen",
           "description": "Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.",
-          "stars": 47757,
-          "forks": 5983,
+          "stars": 47758,
+          "forks": 5984,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-08-17T17:38:16Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 1,
+          "deltaSince": "2026-12-03",
           "prevRank": 7,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 47757
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 47758
             }
           ],
           "rank": 7,
@@ -180,19 +208,23 @@
           "repo": "zai-org/ChatGLM-6B",
           "url": "https://github.com/zai-org/ChatGLM-6B",
           "description": "ChatGLM-6B: An Open Bilingual Dialogue Language Model | 开源双语对话语言模型",
-          "stars": 40819,
-          "forks": 5080,
+          "stars": 40814,
+          "forks": 5079,
           "language": "Python",
           "archived": false,
           "pushedAt": "2024-06-27T04:05:25Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": -5,
+          "deltaSince": "2026-12-03",
           "prevRank": 8,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 40819
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 40814
             }
           ],
           "rank": 8,
@@ -205,17 +237,21 @@
           "url": "https://github.com/lm-sys/FastChat",
           "description": "An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.",
           "stars": 39550,
-          "forks": 4765,
+          "forks": 4764,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-05-01T00:25:53Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 0,
+          "deltaSince": "2026-12-03",
           "prevRank": 9,
           "history": [
             {
               "date": "2026-12-03",
+              "stars": 39550
+            },
+            {
+              "date": "2026-12-04",
               "stars": 39550
             }
           ],
@@ -228,19 +264,23 @@
           "repo": "tatsu-lab/stanford_alpaca",
           "url": "https://github.com/tatsu-lab/stanford_alpaca",
           "description": "Code and documentation to train Stanford's Alpaca models, and generate the data.",
-          "stars": 30210,
-          "forks": 3946,
+          "stars": 30209,
+          "forks": 3945,
           "language": "Python",
           "archived": false,
           "pushedAt": "2024-07-17T09:43:05Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": -1,
+          "deltaSince": "2026-12-03",
           "prevRank": 10,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 30210
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 30209
             }
           ],
           "rank": 10,
@@ -258,19 +298,23 @@
           "repo": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188271,
-          "forks": 45807,
+          "stars": 188274,
+          "forks": 45810,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T23:39:44Z",
+          "pushedAt": "2026-12-04T12:42:53Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 3,
+          "deltaSince": "2026-12-03",
           "prevRank": 1,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 188271
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 188274
             }
           ],
           "rank": 1,
@@ -282,19 +326,23 @@
           "repo": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
-          "stars": 150360,
-          "forks": 25229,
+          "stars": 150384,
+          "forks": 25231,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T22:58:02Z",
+          "pushedAt": "2026-12-04T08:32:53Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 24,
+          "deltaSince": "2026-12-03",
           "prevRank": 2,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 150360
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 150384
             }
           ],
           "rank": 2,
@@ -306,19 +354,23 @@
           "repo": "FoundationAgents/MetaGPT",
           "url": "https://github.com/FoundationAgents/MetaGPT",
           "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-          "stars": 71567,
-          "forks": 9143,
+          "stars": 71572,
+          "forks": 9145,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-01-21T10:12:33Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 5,
+          "deltaSince": "2026-12-03",
           "prevRank": 3,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 71567
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 71572
             }
           ],
           "rank": 3,
@@ -330,19 +382,23 @@
           "repo": "microsoft/autogen",
           "url": "https://github.com/microsoft/autogen",
           "description": "A programming framework for agentic AI",
-          "stars": 61970,
+          "stars": 61966,
           "forks": 9440,
           "language": "Python",
           "archived": true,
           "pushedAt": "2026-11-12T10:19:36Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": -4,
+          "deltaSince": "2026-12-03",
           "prevRank": 4,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 61970
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 61966
             }
           ],
           "rank": 4,
@@ -354,19 +410,23 @@
           "repo": "crewAIInc/crewAI",
           "url": "https://github.com/crewAIInc/crewAI",
           "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-          "stars": 61482,
-          "forks": 9372,
+          "stars": 61498,
+          "forks": 9378,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T23:20:30Z",
+          "pushedAt": "2026-12-04T12:23:12Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 16,
+          "deltaSince": "2026-12-03",
           "prevRank": 5,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 61482
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 61498
             }
           ],
           "rank": 5,
@@ -378,19 +438,23 @@
           "repo": "langchain-ai/langgraph",
           "url": "https://github.com/langchain-ai/langgraph",
           "description": "Build resilient agents.",
-          "stars": 45785,
-          "forks": 7934,
+          "stars": 45817,
+          "forks": 7937,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-03T22:35:49Z",
+          "pushedAt": "2026-12-04T09:46:22Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 32,
+          "deltaSince": "2026-12-03",
           "prevRank": 6,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 45785
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 45817
             }
           ],
           "rank": 6,
@@ -402,19 +466,23 @@
           "repo": "reworkd/AgentGPT",
           "url": "https://github.com/reworkd/AgentGPT",
           "description": "🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.",
-          "stars": 36268,
-          "forks": 9149,
+          "stars": 36269,
+          "forks": 9146,
           "language": "TypeScript",
           "archived": true,
           "pushedAt": "2025-04-29T01:19:32Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 1,
+          "deltaSince": "2026-12-03",
           "prevRank": 7,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 36268
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 36269
             }
           ],
           "rank": 7,
@@ -427,17 +495,21 @@
           "url": "https://github.com/microsoft/semantic-kernel",
           "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
           "stars": 28833,
-          "forks": 4906,
+          "forks": 4908,
           "language": "C#",
           "archived": false,
           "pushedAt": "2026-12-02T08:54:36Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 0,
+          "deltaSince": "2026-12-03",
           "prevRank": 8,
           "history": [
             {
               "date": "2026-12-03",
+              "stars": 28833
+            },
+            {
+              "date": "2026-12-04",
               "stars": 28833
             }
           ],
@@ -450,19 +522,23 @@
           "repo": "yoheinakajima/babyagi",
           "url": "https://github.com/yoheinakajima/babyagi",
           "description": "",
-          "stars": 22364,
-          "forks": 2832,
+          "stars": 22363,
+          "forks": 2833,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-01-31T05:05:45Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": -1,
+          "deltaSince": "2026-12-03",
           "prevRank": 9,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 22364
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 22363
             }
           ],
           "rank": 9,
@@ -474,19 +550,23 @@
           "repo": "TransformerOptimus/SuperAGI",
           "url": "https://github.com/TransformerOptimus/SuperAGI",
           "description": "<⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably.",
-          "stars": 17755,
+          "stars": 17759,
           "forks": 2226,
           "language": "Python",
           "archived": false,
           "pushedAt": "2025-01-22T22:14:07Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 4,
+          "deltaSince": "2026-12-03",
           "prevRank": 10,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 17755
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 17759
             }
           ],
           "rank": 10,
@@ -504,19 +584,23 @@
           "repo": "microsoft/vscode",
           "url": "https://github.com/microsoft/vscode",
           "description": "Visual Studio Code",
-          "stars": 195727,
-          "forks": 43922,
+          "stars": 195747,
+          "forks": 44010,
           "language": "TypeScript",
           "archived": false,
-          "pushedAt": "2026-12-03T23:38:30Z",
+          "pushedAt": "2026-12-04T12:17:22Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 20,
+          "deltaSince": "2026-12-03",
           "prevRank": 1,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 195727
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 195747
             }
           ],
           "rank": 1,
@@ -528,19 +612,23 @@
           "repo": "neovim/neovim",
           "url": "https://github.com/neovim/neovim",
           "description": "Vim-fork focused on extensibility and usability",
-          "stars": 104191,
-          "forks": 7351,
+          "stars": 104231,
+          "forks": 7352,
           "language": "Vim Script",
           "archived": false,
-          "pushedAt": "2026-12-03T12:25:01Z",
+          "pushedAt": "2026-12-04T12:25:12Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 40,
+          "deltaSince": "2026-12-03",
           "prevRank": 2,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 104191
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 104231
             }
           ],
           "rank": 2,
@@ -552,19 +640,23 @@
           "repo": "zed-industries/zed",
           "url": "https://github.com/zed-industries/zed",
           "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-          "stars": 96316,
-          "forks": 11984,
+          "stars": 96370,
+          "forks": 11996,
           "language": "Rust",
           "archived": false,
-          "pushedAt": "2026-12-03T23:24:51Z",
+          "pushedAt": "2026-12-04T12:47:52Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 54,
+          "deltaSince": "2026-12-03",
           "prevRank": 3,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 96316
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 96370
             }
           ],
           "rank": 3,
@@ -576,19 +668,23 @@
           "repo": "atom/atom",
           "url": "https://github.com/atom/atom",
           "description": ":atom: The hackable text editor",
-          "stars": 60667,
+          "stars": 60665,
           "forks": 17139,
           "language": "JavaScript",
           "archived": true,
           "pushedAt": "2023-01-03T10:49:48Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": -2,
+          "deltaSince": "2026-12-03",
           "prevRank": 4,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 60667
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 60665
             }
           ],
           "rank": 4,
@@ -600,19 +696,23 @@
           "repo": "helix-editor/helix",
           "url": "https://github.com/helix-editor/helix",
           "description": "A post-modern modal text editor.",
-          "stars": 47212,
-          "forks": 3985,
+          "stars": 47247,
+          "forks": 3987,
           "language": "Rust",
           "archived": false,
           "pushedAt": "2026-11-30T06:30:31Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 35,
+          "deltaSince": "2026-12-03",
           "prevRank": 5,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 47212
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 47247
             }
           ],
           "rank": 5,
@@ -625,17 +725,21 @@
           "url": "https://github.com/vim/vim",
           "description": "The official Vim repository",
           "stars": 41402,
-          "forks": 6247,
+          "forks": 6246,
           "language": "Vim Script",
           "archived": false,
           "pushedAt": "2026-12-03T21:38:41Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 0,
+          "deltaSince": "2026-12-03",
           "prevRank": 6,
           "history": [
             {
               "date": "2026-12-03",
+              "stars": 41402
+            },
+            {
+              "date": "2026-12-04",
               "stars": 41402
             }
           ],
@@ -648,19 +752,23 @@
           "repo": "lapce/lapce",
           "url": "https://github.com/lapce/lapce",
           "description": "Lightning-fast and Powerful Code Editor written in Rust",
-          "stars": 39163,
-          "forks": 1370,
+          "stars": 39162,
+          "forks": 1371,
           "language": "Rust",
           "archived": false,
           "pushedAt": "2026-11-29T00:24:38Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": -1,
+          "deltaSince": "2026-12-03",
           "prevRank": 7,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 39163
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 39162
             }
           ],
           "rank": 7,
@@ -672,19 +780,23 @@
           "repo": "micro-editor/micro",
           "url": "https://github.com/micro-editor/micro",
           "description": "A modern and intuitive terminal-based text editor",
-          "stars": 30064,
-          "forks": 1415,
+          "stars": 30082,
+          "forks": 1416,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-03T00:29:40Z",
+          "pushedAt": "2026-12-04T00:28:56Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 18,
+          "deltaSince": "2026-12-03",
           "prevRank": 8,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 30064
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 30082
             }
           ],
           "rank": 8,
@@ -702,12 +814,16 @@
           "archived": false,
           "pushedAt": "2024-03-19T00:11:37Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 0,
+          "deltaSince": "2026-12-03",
           "prevRank": 9,
           "history": [
             {
               "date": "2026-12-03",
+              "stars": 19790
+            },
+            {
+              "date": "2026-12-04",
               "stars": 19790
             }
           ],
@@ -720,19 +836,23 @@
           "repo": "mawww/kakoune",
           "url": "https://github.com/mawww/kakoune",
           "description": "mawww's experiment for a better code editor",
-          "stars": 11164,
+          "stars": 11165,
           "forks": 787,
           "language": "C++",
           "archived": false,
           "pushedAt": "2026-11-25T09:09:52Z",
           "stale": false,
-          "starsDelta": null,
-          "deltaSince": null,
+          "starsDelta": 1,
+          "deltaSince": "2026-12-03",
           "prevRank": 10,
           "history": [
             {
               "date": "2026-12-03",
               "stars": 11164
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 11165
             }
           ],
           "rank": 10,
