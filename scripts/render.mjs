@@ -20,7 +20,7 @@ export async function renderAll() {
   if (!data) throw new Error("data/leaderboard.json is missing or invalid")
   const bench = await readJson(file("data/bench.json"), null)
   await mkdir(file("docs/"), { recursive: true })
-  await writeFile(file("docs/board.svg"), renderBoardSvg(data))
+  await writeFile(file("docs/board.svg"), renderBoardSvg(data, bench))
   await writeFile(file("README.md"), renderReadme(data, bench))
   console.log("wrote docs/board.svg and README.md")
 }
