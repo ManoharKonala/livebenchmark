@@ -56,6 +56,8 @@ Known limits:
 - Projects that ship through tags or package registries without GitHub releases score low on both release metrics.
 - Archived repos still get a score; it is usually low because nothing is happening, which is accurate.
 - Commits pushed directly and squashed merges both count as one commit, so workflow differences affect the commit metric.
+- Projects that land changes without GitHub's merge button (Vim applies patches by hand, for example) show a low PR
+  merge rate even when contributions are accepted.
 
 ## 2. Install and startup
 
@@ -67,11 +69,12 @@ the pip cache turned off. Measured:
 
 - **Install size**: disk space the package and its dependencies add, compared with an empty environment.
 - **Packages**: how many packages pip installs, including the tool itself.
-- **Import time**: median of 5 runs of `python -c "import <module>"`, minus the median time to start Python with nothing
+- **Import time**: median of 5 runs of `python -c "import <module>"`, where the module is the one you build with
+  (for example `langchain.agents`, not the near-empty `langchain` package), minus the median time to start Python with nothing
   imported. One unmeasured run comes first.
 - **Install time**: how long `pip install` took. It includes downloads, so it is noisier than the other numbers.
 
-For a **prebuilt program**, the Linux x86-64 asset of the latest GitHub release is downloaded and unpacked. Measured:
+For a **prebuilt program**, the Linux x86-64 asset of the newest GitHub release that has one is downloaded and unpacked. Measured:
 
 - **Download size**: the asset's size as reported by GitHub.
 - **Install size**: the unpacked size on disk.
