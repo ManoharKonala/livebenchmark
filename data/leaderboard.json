@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:20:40.121Z",
+  "generatedAt": "2026-12-04T13:29:43.203Z",
   "source": "GitHub REST API",
   "rankBy": "health",
   "weights": {
@@ -23,14 +23,14 @@
           "url": "https://github.com/ggml-org/llama.cpp",
           "description": "LLM inference in C/C++",
           "stars": 137245,
-          "forks": 26512,
+          "forks": 26513,
           "language": "C++",
           "archived": false,
-          "pushedAt": "2026-12-04T13:16:27Z",
+          "pushedAt": "2026-12-04T13:20:31Z",
           "stale": false,
           "starsDelta": 82,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 1,
           "health": {
             "stale": false,
             "metrics": {
@@ -58,9 +58,9 @@
               "prs": 87.5,
               "cadence": 94.4,
               "recency": 88.9,
-              "momentum": 100
+              "momentum": 88.9
             },
-            "score": 88.7
+            "score": 87
           },
           "history": [
             {
@@ -70,11 +70,11 @@
             {
               "date": "2026-12-04",
               "stars": 137245,
-              "score": 88.7
+              "score": 87
             }
           ],
           "rank": 1,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Transformers",
@@ -86,11 +86,11 @@
           "forks": 35391,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-04T12:58:06Z",
+          "pushedAt": "2026-12-04T13:24:31Z",
           "stale": false,
           "starsDelta": 34,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 2,
           "health": {
             "stale": false,
             "metrics": {
@@ -134,7 +134,7 @@
             }
           ],
           "rank": 2,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "vLLM",
@@ -146,17 +146,17 @@
           "forks": 25713,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-04T13:08:28Z",
+          "pushedAt": "2026-12-04T13:22:50Z",
           "stale": false,
           "starsDelta": 52,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 3,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 5942,
-              "authors": 72,
-              "topAuthorShare": 0.11,
+              "commits90d": 5944,
+              "authors": 73,
+              "topAuthorShare": 0.09,
               "releases365": 32,
               "releasesCapped": false,
               "hasReleases": true,
@@ -194,7 +194,7 @@
             }
           ],
           "rank": 3,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "LocalAI",
@@ -210,7 +210,7 @@
           "stale": false,
           "starsDelta": 6,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 4,
           "health": {
             "stale": false,
             "metrics": {
@@ -254,7 +254,7 @@
             }
           ],
           "rank": 4,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Ollama",
@@ -262,15 +262,15 @@
           "repo": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 189097,
+          "stars": 189099,
           "forks": 19384,
           "language": "Go",
           "archived": false,
           "pushedAt": "2026-12-04T09:48:48Z",
           "stale": false,
-          "starsDelta": 81,
+          "starsDelta": 83,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 5,
           "health": {
             "stale": false,
             "metrics": {
@@ -288,7 +288,7 @@
               "prsMerged": 291,
               "prMergeRate": 0.237,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 81,
+              "momentum": 83,
               "momentumDays": 1
             },
             "pct": {
@@ -298,9 +298,9 @@
               "prs": 50,
               "cadence": 94.4,
               "recency": 88.9,
-              "momentum": 88.9
+              "momentum": 100
             },
-            "score": 70.3
+            "score": 72
           },
           "history": [
             {
@@ -309,12 +309,12 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 189097,
-              "score": 70.3
+              "stars": 189099,
+              "score": 72
             }
           ],
           "rank": 5,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Text Generation WebUI",
@@ -330,7 +330,7 @@
           "stale": false,
           "starsDelta": 1,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 6,
           "health": {
             "stale": false,
             "metrics": {
@@ -374,7 +374,7 @@
             }
           ],
           "rank": 6,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "FastChat",
@@ -390,7 +390,7 @@
           "stale": false,
           "starsDelta": 0,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 7,
           "health": {
             "stale": false,
             "metrics": {
@@ -434,7 +434,7 @@
             }
           ],
           "rank": 7,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "GPT4All",
@@ -450,7 +450,7 @@
           "stale": false,
           "starsDelta": 3,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 8,
           "health": {
             "stale": false,
             "metrics": {
@@ -494,7 +494,7 @@
             }
           ],
           "rank": 8,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "ChatGLM-6B",
@@ -510,7 +510,7 @@
           "stale": false,
           "starsDelta": -5,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 9,
           "health": {
             "stale": false,
             "metrics": {
@@ -554,7 +554,7 @@
             }
           ],
           "rank": 9,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Stanford Alpaca",
@@ -570,7 +570,7 @@
           "stale": false,
           "starsDelta": -1,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 10,
           "health": {
             "stale": false,
             "metrics": {
@@ -614,7 +614,7 @@
             }
           ],
           "rank": 10,
-          "rankDelta": null
+          "rankDelta": 0
         }
       ]
     },
@@ -636,7 +636,7 @@
           "stale": false,
           "starsDelta": 25,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 1,
           "health": {
             "stale": false,
             "metrics": {
@@ -680,7 +680,7 @@
             }
           ],
           "rank": 1,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "AutoGPT",
@@ -696,7 +696,7 @@
           "stale": false,
           "starsDelta": 3,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 2,
           "health": {
             "stale": false,
             "metrics": {
@@ -740,7 +740,7 @@
             }
           ],
           "rank": 2,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "CrewAI",
@@ -756,7 +756,7 @@
           "stale": false,
           "starsDelta": 17,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 3,
           "health": {
             "stale": false,
             "metrics": {
@@ -800,7 +800,7 @@
             }
           ],
           "rank": 3,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "LangGraph",
@@ -816,7 +816,7 @@
           "stale": false,
           "starsDelta": 32,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 4,
           "health": {
             "stale": false,
             "metrics": {
@@ -860,7 +860,7 @@
             }
           ],
           "rank": 4,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Semantic Kernel",
@@ -876,7 +876,7 @@
           "stale": false,
           "starsDelta": 0,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 5,
           "health": {
             "stale": false,
             "metrics": {
@@ -920,7 +920,7 @@
             }
           ],
           "rank": 5,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "MetaGPT",
@@ -936,7 +936,7 @@
           "stale": false,
           "starsDelta": 5,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 6,
           "health": {
             "stale": false,
             "metrics": {
@@ -964,9 +964,9 @@
               "prs": 18.8,
               "cadence": 22.2,
               "recency": 33.3,
-              "momentum": 66.7
+              "momentum": 61.1
             },
-            "score": 35.5
+            "score": 34.6
           },
           "history": [
             {
@@ -976,11 +976,11 @@
             {
               "date": "2026-12-04",
               "stars": 71572,
-              "score": 35.5
+              "score": 34.6
             }
           ],
           "rank": 6,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "AutoGen",
@@ -996,7 +996,7 @@
           "stale": false,
           "starsDelta": -5,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 7,
           "health": {
             "stale": false,
             "metrics": {
@@ -1040,7 +1040,7 @@
             }
           ],
           "rank": 7,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "SuperAGI",
@@ -1048,15 +1048,15 @@
           "repo": "TransformerOptimus/SuperAGI",
           "url": "https://github.com/TransformerOptimus/SuperAGI",
           "description": "<⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developers to build, manage & run useful autonomous agents quickly and reliably.",
-          "stars": 17759,
-          "forks": 2226,
+          "stars": 17760,
+          "forks": 2227,
           "language": "Python",
           "archived": false,
           "pushedAt": "2025-01-22T22:14:07Z",
           "stale": false,
-          "starsDelta": 4,
+          "starsDelta": 5,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 8,
           "health": {
             "stale": false,
             "metrics": {
@@ -1074,7 +1074,7 @@
               "prsMerged": 0,
               "prMergeRate": 0,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 4,
+              "momentum": 5,
               "momentumDays": 1
             },
             "pct": {
@@ -1084,9 +1084,9 @@
               "prs": 18.8,
               "cadence": 22.2,
               "recency": 22.2,
-              "momentum": 55.6
+              "momentum": 61.1
             },
-            "score": 23.3
+            "score": 24.1
           },
           "history": [
             {
@@ -1095,12 +1095,12 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 17759,
-              "score": 23.3
+              "stars": 17760,
+              "score": 24.1
             }
           ],
           "rank": 8,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "AgentGPT",
@@ -1116,7 +1116,7 @@
           "stale": false,
           "starsDelta": 1,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 9,
           "health": {
             "stale": false,
             "metrics": {
@@ -1160,7 +1160,7 @@
             }
           ],
           "rank": 9,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "BabyAGI",
@@ -1176,7 +1176,7 @@
           "stale": false,
           "starsDelta": -1,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 10,
           "health": {
             "stale": false,
             "metrics": {
@@ -1220,7 +1220,7 @@
             }
           ],
           "rank": 10,
-          "rankDelta": null
+          "rankDelta": 0
         }
       ]
     },
@@ -1234,15 +1234,15 @@
           "repo": "zed-industries/zed",
           "url": "https://github.com/zed-industries/zed",
           "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-          "stars": 96373,
+          "stars": 96374,
           "forks": 11996,
           "language": "Rust",
           "archived": false,
           "pushedAt": "2026-12-04T13:09:28Z",
           "stale": false,
-          "starsDelta": 57,
+          "starsDelta": 58,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 1,
           "health": {
             "stale": false,
             "metrics": {
@@ -1260,7 +1260,7 @@
               "prsMerged": 1357,
               "prMergeRate": 0.589,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 57,
+              "momentum": 58,
               "momentumDays": 1
             },
             "pct": {
@@ -1281,12 +1281,12 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 96373,
+              "stars": 96374,
               "score": 82.2
             }
           ],
           "rank": 1,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Neovim",
@@ -1294,20 +1294,20 @@
           "repo": "neovim/neovim",
           "url": "https://github.com/neovim/neovim",
           "description": "Vim-fork focused on extensibility and usability",
-          "stars": 104231,
+          "stars": 104232,
           "forks": 7352,
           "language": "Vim Script",
           "archived": false,
-          "pushedAt": "2026-12-04T12:25:12Z",
+          "pushedAt": "2026-12-04T13:28:07Z",
           "stale": false,
-          "starsDelta": 40,
+          "starsDelta": 41,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 2,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 963,
-              "authors": 21,
+              "commits90d": 964,
+              "authors": 20,
               "topAuthorShare": 0.38,
               "releases365": 12,
               "releasesCapped": false,
@@ -1320,7 +1320,7 @@
               "prsMerged": 794,
               "prMergeRate": 0.737,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 40,
+              "momentum": 41,
               "momentumDays": 1
             },
             "pct": {
@@ -1341,12 +1341,12 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 104231,
+              "stars": 104232,
               "score": 80.8
             }
           ],
           "rank": 2,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Visual Studio Code",
@@ -1355,14 +1355,14 @@
           "url": "https://github.com/microsoft/vscode",
           "description": "Visual Studio Code",
           "stars": 195749,
-          "forks": 44016,
+          "forks": 44022,
           "language": "TypeScript",
           "archived": false,
-          "pushedAt": "2026-12-04T13:14:35Z",
+          "pushedAt": "2026-12-04T13:26:22Z",
           "stale": false,
           "starsDelta": 22,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 3,
           "health": {
             "stale": false,
             "metrics": {
@@ -1406,7 +1406,7 @@
             }
           ],
           "rank": 3,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Kakoune",
@@ -1422,7 +1422,7 @@
           "stale": false,
           "starsDelta": 1,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 4,
           "health": {
             "stale": false,
             "metrics": {
@@ -1466,7 +1466,7 @@
             }
           ],
           "rank": 4,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Vim",
@@ -1482,7 +1482,7 @@
           "stale": false,
           "starsDelta": 0,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 5,
           "health": {
             "stale": false,
             "metrics": {
@@ -1526,7 +1526,7 @@
             }
           ],
           "rank": 5,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Micro",
@@ -1542,7 +1542,7 @@
           "stale": false,
           "starsDelta": 20,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 6,
           "health": {
             "stale": false,
             "metrics": {
@@ -1586,7 +1586,7 @@
             }
           ],
           "rank": 6,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Helix",
@@ -1602,7 +1602,7 @@
           "stale": false,
           "starsDelta": 37,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 7,
           "health": {
             "stale": false,
             "metrics": {
@@ -1646,7 +1646,7 @@
             }
           ],
           "rank": 7,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Lapce",
@@ -1662,7 +1662,7 @@
           "stale": false,
           "starsDelta": -1,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 8,
           "health": {
             "stale": false,
             "metrics": {
@@ -1706,7 +1706,7 @@
             }
           ],
           "rank": 8,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Xi Editor",
@@ -1722,7 +1722,7 @@
           "stale": false,
           "starsDelta": 0,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 9,
           "health": {
             "stale": false,
             "metrics": {
@@ -1766,7 +1766,7 @@
             }
           ],
           "rank": 9,
-          "rankDelta": null
+          "rankDelta": 0
         },
         {
           "name": "Atom",
@@ -1782,7 +1782,7 @@
           "stale": false,
           "starsDelta": -2,
           "deltaSince": "2026-12-03",
-          "prevRank": null,
+          "prevRank": 10,
           "health": {
             "stale": false,
             "metrics": {
@@ -1826,7 +1826,7 @@
             }
           ],
           "rank": 10,
-          "rankDelta": null
+          "rankDelta": 0
         }
       ]
     }
