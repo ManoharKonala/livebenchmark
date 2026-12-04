@@ -1,0 +1,77 @@
+name: Benchmark
+
+# Install, startup and CPU inference measurements. The method is in METHODOLOGY.md.
+on:
+  schedule:
+    - cron: "0 2 * * *" # every day at 02:00 UTC, after the leaderboard update
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["bench/**", ".github/workflows/bench.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bench
+  cancel-in-progress: false
+
+jobs:
+  install:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Measure install size, packages and startup
+        run: python bench/install_bench.py --out install.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: install
+          path: install.json
+
+  inference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet psutil
+      - name: Measure CPU inference
+        run: python bench/inference_bench.py --out inference.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: inference
+          path: inference.json
+
+  # Runs even if a job above failed, so the other job's results are still saved.
+  publish:
+    needs: [install, inference]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          path: results
+          merge-multiple: true
+      - run: python bench/publish.py results
+      - name: Commit if anything changed
+        run: |
+          scripts/commit-data.sh "data: benchmark results $(date -u +%Y-%m-%d)" data/bench.json
