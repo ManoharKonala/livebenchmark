@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:29:43.203Z",
+  "generatedAt": "2026-12-04T13:41:01.031Z",
   "source": "GitHub REST API",
   "rankBy": "health",
   "weights": {
@@ -22,13 +22,13 @@
           "repo": "ggml-org/llama.cpp",
           "url": "https://github.com/ggml-org/llama.cpp",
           "description": "LLM inference in C/C++",
-          "stars": 137245,
+          "stars": 137246,
           "forks": 26513,
           "language": "C++",
           "archived": false,
           "pushedAt": "2026-12-04T13:20:31Z",
           "stale": false,
-          "starsDelta": 82,
+          "starsDelta": 83,
           "deltaSince": "2026-12-03",
           "prevRank": 1,
           "health": {
@@ -48,7 +48,7 @@
               "prsMerged": 1834,
               "prMergeRate": 0.583,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 82,
+              "momentum": 83,
               "momentumDays": 1
             },
             "pct": {
@@ -69,7 +69,7 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 137245,
+              "stars": 137246,
               "score": 87
             }
           ],
@@ -83,10 +83,10 @@
           "url": "https://github.com/huggingface/transformers",
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
           "stars": 169622,
-          "forks": 35391,
+          "forks": 35390,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-04T13:24:31Z",
+          "pushedAt": "2026-12-04T13:36:33Z",
           "stale": false,
           "starsDelta": 34,
           "deltaSince": "2026-12-03",
@@ -146,7 +146,7 @@
           "forks": 25713,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-04T13:22:50Z",
+          "pushedAt": "2026-12-04T13:34:14Z",
           "stale": false,
           "starsDelta": 52,
           "deltaSince": "2026-12-03",
@@ -154,8 +154,8 @@
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 5944,
-              "authors": 73,
+              "commits90d": 5945,
+              "authors": 74,
               "topAuthorShare": 0.09,
               "releases365": 32,
               "releasesCapped": false,
@@ -202,13 +202,13 @@
           "repo": "mudler/LocalAI",
           "url": "https://github.com/mudler/LocalAI",
           "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-          "stars": 50685,
+          "stars": 50686,
           "forks": 4671,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-04T12:42:38Z",
+          "pushedAt": "2026-12-04T13:27:26Z",
           "stale": false,
-          "starsDelta": 6,
+          "starsDelta": 7,
           "deltaSince": "2026-12-03",
           "prevRank": 4,
           "health": {
@@ -228,7 +228,7 @@
               "prsMerged": 298,
               "prMergeRate": 0.604,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 6,
+              "momentum": 7,
               "momentumDays": 1
             },
             "pct": {
@@ -249,7 +249,7 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 50685,
+              "stars": 50686,
               "score": 74.5
             }
           ],
@@ -262,13 +262,13 @@
           "repo": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 189099,
+          "stars": 189100,
           "forks": 19384,
           "language": "Go",
           "archived": false,
           "pushedAt": "2026-12-04T09:48:48Z",
           "stale": false,
-          "starsDelta": 83,
+          "starsDelta": 84,
           "deltaSince": "2026-12-03",
           "prevRank": 5,
           "health": {
@@ -288,7 +288,7 @@
               "prsMerged": 291,
               "prMergeRate": 0.237,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 83,
+              "momentum": 84,
               "momentumDays": 1
             },
             "pct": {
@@ -309,7 +309,7 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 189099,
+              "stars": 189100,
               "score": 72
             }
           ],
@@ -692,7 +692,7 @@
           "forks": 45810,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-04T13:12:04Z",
+          "pushedAt": "2026-12-04T13:37:28Z",
           "stale": false,
           "starsDelta": 3,
           "deltaSince": "2026-12-03",
@@ -748,13 +748,13 @@
           "repo": "crewAIInc/crewAI",
           "url": "https://github.com/crewAIInc/crewAI",
           "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-          "stars": 61499,
+          "stars": 61500,
           "forks": 9379,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-12-04T12:23:12Z",
           "stale": false,
-          "starsDelta": 17,
+          "starsDelta": 18,
           "deltaSince": "2026-12-03",
           "prevRank": 3,
           "health": {
@@ -774,7 +774,7 @@
               "prsMerged": 425,
               "prMergeRate": 0.299,
               "window": "2026-08-06..2026-11-04",
-              "momentum": 17,
+              "momentum": 18,
               "momentumDays": 1
             },
             "pct": {
@@ -795,7 +795,7 @@
             },
             {
               "date": "2026-12-04",
-              "stars": 61499,
+              "stars": 61500,
               "score": 79.5
             }
           ],
@@ -1238,7 +1238,7 @@
           "forks": 11996,
           "language": "Rust",
           "archived": false,
-          "pushedAt": "2026-12-04T13:09:28Z",
+          "pushedAt": "2026-12-04T13:30:12Z",
           "stale": false,
           "starsDelta": 58,
           "deltaSince": "2026-12-03",
@@ -1355,10 +1355,10 @@
           "url": "https://github.com/microsoft/vscode",
           "description": "Visual Studio Code",
           "stars": 195749,
-          "forks": 44022,
+          "forks": 44029,
           "language": "TypeScript",
           "archived": false,
-          "pushedAt": "2026-12-04T13:26:22Z",
+          "pushedAt": "2026-12-04T13:39:24Z",
           "stale": false,
           "starsDelta": 22,
           "deltaSince": "2026-12-03",
@@ -1366,7 +1366,7 @@
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 8521,
+              "commits90d": 8522,
               "authors": 30,
               "topAuthorShare": 0.08,
               "releases365": 71,
@@ -1432,7 +1432,7 @@
               "releases365": 2,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 197,
+              "daysSinceRelease": 198,
               "issuesOpened": 16,
               "issuesClosed": 5,
               "issueCloseRate": 0.313,
@@ -1595,7 +1595,7 @@
           "url": "https://github.com/helix-editor/helix",
           "description": "A post-modern modal text editor.",
           "stars": 47249,
-          "forks": 3987,
+          "forks": 3988,
           "language": "Rust",
           "archived": false,
           "pushedAt": "2026-11-30T06:30:31Z",
