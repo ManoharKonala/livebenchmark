@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:01:42Z",
+  "updatedAt": "2026-12-08T12:52:30Z",
   "notMeasured": {
     "Significant-Gravitas/AutoGPT": "A full application run with Docker, not an installable library",
     "reworkd/AgentGPT": "A full application run with Docker, not an installable library",
@@ -11,7 +11,7 @@
   },
   "install": {
     "kind": "install",
-    "measuredAt": "2026-12-07T11:01:33Z",
+    "measuredAt": "2026-12-08T12:52:22Z",
     "runner": {
       "os": "Linux 7.0.0-1018-aws",
       "cpu": "Intel(R) Xeon(R) 6975P-C",
@@ -25,14 +25,14 @@
         "repo": "huggingface/transformers",
         "kind": "package",
         "name": "transformers",
-        "version": "5.26.0",
-        "installSec": 12.7,
-        "installMB": 262.5,
+        "version": "5.27.0",
+        "installSec": 13.0,
+        "installMB": 263.0,
         "packages": 33,
         "importMs": {
-          "median": 496.3,
-          "min": 494.5,
-          "max": 505.8,
+          "median": 500.5,
+          "min": 497.4,
+          "max": 504.0,
           "n": 5
         },
         "ok": true,
@@ -42,14 +42,14 @@
         "repo": "vllm-project/vllm",
         "kind": "package",
         "name": "vllm",
-        "version": "0.34.0",
-        "installSec": 117.2,
-        "installMB": 9306.9,
-        "packages": 197,
+        "version": "0.35.0",
+        "installSec": 120.8,
+        "installMB": 9348.0,
+        "packages": 198,
         "importMs": {
-          "median": 1186.5,
-          "min": 1172.6,
-          "max": 1192.2,
+          "median": 1239.9,
+          "min": 1217.4,
+          "max": 1254.3,
           "n": 5
         },
         "ok": true,
@@ -60,13 +60,13 @@
         "kind": "package",
         "name": "gpt4all",
         "version": "2.8.2",
-        "installSec": 2.9,
+        "installSec": 3.2,
         "installMB": 215.1,
         "packages": 7,
         "importMs": {
-          "median": 87.3,
-          "min": 86.2,
-          "max": 88.6,
+          "median": 91.4,
+          "min": 90.5,
+          "max": 94.0,
           "n": 5
         },
         "ok": true,
@@ -77,13 +77,13 @@
         "kind": "package",
         "name": "fschat",
         "version": "0.2.36",
-        "installSec": 12.3,
+        "installSec": 12.5,
         "installMB": 141.7,
         "packages": 47,
         "importMs": {
-          "median": 15.5,
-          "min": 15.5,
-          "max": 15.6,
+          "median": 16.6,
+          "min": 16.0,
+          "max": 16.8,
           "n": 5
         },
         "ok": true,
@@ -94,13 +94,13 @@
         "kind": "package",
         "name": "langchain",
         "version": "1.5.2",
-        "installSec": 5.6,
+        "installSec": 5.8,
         "installMB": 70.9,
         "packages": 39,
         "importMs": {
-          "median": 630.3,
-          "min": 622.9,
-          "max": 631.5,
+          "median": 653.3,
+          "min": 640.3,
+          "max": 661.1,
           "n": 5
         },
         "ok": true,
@@ -123,9 +123,9 @@
         "installMB": 35.1,
         "packages": 11,
         "importMs": {
-          "median": 30.1,
-          "min": 30.0,
-          "max": 30.4,
+          "median": 31.7,
+          "min": 31.6,
+          "max": 32.1,
           "n": 5
         },
         "ok": true,
@@ -136,13 +136,13 @@
         "kind": "package",
         "name": "crewai",
         "version": "1.15.50",
-        "installSec": 23.9,
+        "installSec": 24.7,
         "installMB": 738.4,
         "packages": 120,
         "importMs": {
-          "median": 1821.6,
-          "min": 1784.3,
-          "max": 1827.7,
+          "median": 1871.5,
+          "min": 1867.1,
+          "max": 1879.5,
           "n": 5
         },
         "ok": true,
@@ -153,13 +153,13 @@
         "kind": "package",
         "name": "langgraph",
         "version": "1.2.25",
-        "installSec": 5.4,
+        "installSec": 5.7,
         "installMB": 69.6,
         "packages": 38,
         "importMs": {
-          "median": 510.1,
-          "min": 508.6,
-          "max": 512.8,
+          "median": 523.6,
+          "min": 522.6,
+          "max": 530.1,
           "n": 5
         },
         "ok": true,
@@ -170,13 +170,13 @@
         "kind": "package",
         "name": "semantic-kernel",
         "version": "1.47.0",
-        "installSec": 20.3,
-        "installMB": 468.7,
+        "installSec": 20.8,
+        "installMB": 468.8,
         "packages": 95,
         "importMs": {
-          "median": 1026.4,
-          "min": 1017.7,
-          "max": 1037.8,
+          "median": 1065.8,
+          "min": 1059.6,
+          "max": 1088.1,
           "n": 5
         },
         "ok": true,
@@ -187,13 +187,13 @@
         "kind": "package",
         "name": "babyagi",
         "version": "0.1.4",
-        "installSec": 26.2,
+        "installSec": 26.5,
         "installMB": 636.9,
         "packages": 77,
         "importMs": {
-          "median": 3146.2,
-          "min": 3126.2,
-          "max": 3175.8,
+          "median": 3267.7,
+          "min": 3229.9,
+          "max": 3300.5,
           "n": 5
         },
         "ok": true,
@@ -208,9 +208,9 @@
         "downloadMB": 1600.4,
         "installMB": 2585.4,
         "startMs": {
-          "median": 8.6,
-          "min": 7.1,
-          "max": 9.0,
+          "median": 9.8,
+          "min": 8.7,
+          "max": 10.2,
           "n": 5
         },
         "ok": true,
@@ -220,14 +220,14 @@
         "repo": "ggml-org/llama.cpp",
         "kind": "program",
         "name": "llama-cli",
-        "version": "b13044",
-        "asset": "llama-b13044-bin-ubuntu-x64.tar.gz",
+        "version": "b13074",
+        "asset": "llama-b13074-bin-ubuntu-x64.tar.gz",
         "downloadMB": 22.7,
-        "installMB": 58.2,
+        "installMB": 58.3,
         "startMs": {
-          "median": 4.7,
-          "min": 4.6,
-          "max": 5.3,
+          "median": 5.2,
+          "min": 4.9,
+          "max": 5.8,
           "n": 5
         },
         "ok": true,
@@ -238,10 +238,10 @@
   },
   "inference": {
     "kind": "inference",
-    "measuredAt": "2026-12-07T10:59:45Z",
+    "measuredAt": "2026-12-08T12:50:37Z",
     "runner": {
       "os": "Linux 7.0.0-1020-azure",
-      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
       "cores": 4,
       "memoryGB": 15.6,
       "python": "3.11.18",
@@ -265,18 +265,18 @@
       {
         "repo": "ggml-org/llama.cpp",
         "runtime": "llama.cpp",
-        "version": "b13044",
+        "version": "b13074",
         "format": "GGUF Q4_K_M",
         "tokensPerSec": {
-          "median": 58.7,
-          "min": 57.8,
-          "max": 58.9,
+          "median": 35.2,
+          "min": 34.4,
+          "max": 35.3,
           "n": 5
         },
         "firstTokenMs": {
-          "median": 201.0,
-          "min": 193.0,
-          "max": 212.0,
+          "median": 271.0,
+          "min": 258.0,
+          "max": 292.0,
           "n": 5
         },
         "tokens": {
@@ -295,15 +295,15 @@
         "version": "v0.40.22-rc0",
         "format": "GGUF Q4_K_M",
         "tokensPerSec": {
-          "median": 59.8,
-          "min": 57.8,
-          "max": 60.1,
+          "median": 36.4,
+          "min": 36.2,
+          "max": 36.5,
           "n": 5
         },
         "firstTokenMs": {
-          "median": 181.0,
-          "min": 176.0,
-          "max": 196.0,
+          "median": 235.0,
+          "min": 228.0,
+          "max": 269.0,
           "n": 5
         },
         "tokens": {
@@ -322,15 +322,15 @@
         "version": "2.8.2",
         "format": "GGUF Q4_K_M",
         "tokensPerSec": {
-          "median": 46.9,
-          "min": 46.2,
-          "max": 47.6,
+          "median": 30.3,
+          "min": 30.1,
+          "max": 30.4,
           "n": 5
         },
         "firstTokenMs": {
-          "median": 724.0,
-          "min": 715.0,
-          "max": 744.0,
+          "median": 980.0,
+          "min": 969.0,
+          "max": 993.0,
           "n": 5
         },
         "tokens": {
@@ -346,18 +346,18 @@
       {
         "repo": "huggingface/transformers",
         "runtime": "transformers",
-        "version": "5.26.0 (torch 2.15.0+cpu)",
+        "version": "5.27.0 (torch 2.15.0+cpu)",
         "format": "safetensors, full precision (float32)",
         "tokensPerSec": {
-          "median": 7.1,
-          "min": 7.1,
-          "max": 7.2,
+          "median": 8.8,
+          "min": 8.7,
+          "max": 8.8,
           "n": 5
         },
         "firstTokenMs": {
-          "median": 333.0,
-          "min": 326.0,
-          "max": 339.0,
+          "median": 349.0,
+          "min": 343.0,
+          "max": 359.0,
           "n": 5
         },
         "tokens": {
@@ -366,7 +366,7 @@
           "max": 128,
           "n": 5
         },
-        "peakMemoryMB": 2402,
+        "peakMemoryMB": 2398,
         "ok": true,
         "stale": false
       }
@@ -399,6 +399,12 @@
           "version": "5.26.0",
           "installMB": 262.5,
           "ms": 496.3
+        },
+        {
+          "date": "2026-12-08",
+          "version": "5.27.0",
+          "installMB": 263.0,
+          "ms": 500.5
         }
       ],
       "vllm-project/vllm": [
@@ -425,6 +431,12 @@
           "version": "0.34.0",
           "installMB": 9306.9,
           "ms": 1186.5
+        },
+        {
+          "date": "2026-12-08",
+          "version": "0.35.0",
+          "installMB": 9348.0,
+          "ms": 1239.9
         }
       ],
       "nomic-ai/gpt4all": [
@@ -451,6 +463,12 @@
           "version": "2.8.2",
           "installMB": 215.1,
           "ms": 87.3
+        },
+        {
+          "date": "2026-12-08",
+          "version": "2.8.2",
+          "installMB": 215.1,
+          "ms": 91.4
         }
       ],
       "lm-sys/FastChat": [
@@ -477,6 +495,12 @@
           "version": "0.2.36",
           "installMB": 141.7,
           "ms": 15.5
+        },
+        {
+          "date": "2026-12-08",
+          "version": "0.2.36",
+          "installMB": 141.7,
+          "ms": 16.6
         }
       ],
       "langchain-ai/langchain": [
@@ -503,6 +527,12 @@
           "version": "1.5.2",
           "installMB": 70.9,
           "ms": 630.3
+        },
+        {
+          "date": "2026-12-08",
+          "version": "1.5.2",
+          "installMB": 70.9,
+          "ms": 653.3
         }
       ],
       "microsoft/autogen": [
@@ -529,6 +559,12 @@
           "version": "0.7.5",
           "installMB": 35.1,
           "ms": 30.1
+        },
+        {
+          "date": "2026-12-08",
+          "version": "0.7.5",
+          "installMB": 35.1,
+          "ms": 31.7
         }
       ],
       "crewAIInc/crewAI": [
@@ -555,6 +591,12 @@
           "version": "1.15.50",
           "installMB": 738.4,
           "ms": 1821.6
+        },
+        {
+          "date": "2026-12-08",
+          "version": "1.15.50",
+          "installMB": 738.4,
+          "ms": 1871.5
         }
       ],
       "langchain-ai/langgraph": [
@@ -581,6 +623,12 @@
           "version": "1.2.25",
           "installMB": 69.6,
           "ms": 510.1
+        },
+        {
+          "date": "2026-12-08",
+          "version": "1.2.25",
+          "installMB": 69.6,
+          "ms": 523.6
         }
       ],
       "microsoft/semantic-kernel": [
@@ -607,6 +655,12 @@
           "version": "1.47.0",
           "installMB": 468.7,
           "ms": 1026.4
+        },
+        {
+          "date": "2026-12-08",
+          "version": "1.47.0",
+          "installMB": 468.8,
+          "ms": 1065.8
         }
       ],
       "yoheinakajima/babyagi": [
@@ -633,6 +687,12 @@
           "version": "0.1.4",
           "installMB": 636.9,
           "ms": 3146.2
+        },
+        {
+          "date": "2026-12-08",
+          "version": "0.1.4",
+          "installMB": 636.9,
+          "ms": 3267.7
         }
       ],
       "ollama/ollama": [
@@ -659,6 +719,12 @@
           "version": "v0.40.22-rc0",
           "installMB": 2585.4,
           "ms": 8.6
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v0.40.22-rc0",
+          "installMB": 2585.4,
+          "ms": 9.8
         }
       ],
       "ggml-org/llama.cpp": [
@@ -685,6 +751,12 @@
           "version": "b13044",
           "installMB": 58.2,
           "ms": 4.7
+        },
+        {
+          "date": "2026-12-08",
+          "version": "b13074",
+          "installMB": 58.3,
+          "ms": 5.2
         }
       ]
     },
@@ -717,6 +789,13 @@
           "tokensPerSec": 59.8,
           "firstTokenMs": 181.0,
           "peakMemoryMB": 622
+        },
+        {
+          "date": "2026-12-08",
+          "version": "v0.40.22-rc0",
+          "tokensPerSec": 36.4,
+          "firstTokenMs": 235.0,
+          "peakMemoryMB": 622
         }
       ],
       "nomic-ai/gpt4all": [
@@ -746,6 +825,13 @@
           "version": "2.8.2",
           "tokensPerSec": 46.9,
           "firstTokenMs": 724.0,
+          "peakMemoryMB": 588
+        },
+        {
+          "date": "2026-12-08",
+          "version": "2.8.2",
+          "tokensPerSec": 30.3,
+          "firstTokenMs": 980.0,
           "peakMemoryMB": 588
         }
       ],
@@ -777,6 +863,13 @@
           "tokensPerSec": 7.1,
           "firstTokenMs": 333.0,
           "peakMemoryMB": 2402
+        },
+        {
+          "date": "2026-12-08",
+          "version": "5.27.0 (torch 2.15.0+cpu)",
+          "tokensPerSec": 8.8,
+          "firstTokenMs": 349.0,
+          "peakMemoryMB": 2398
         }
       ],
       "ggml-org/llama.cpp": [
@@ -806,6 +899,13 @@
           "version": "b13044",
           "tokensPerSec": 58.7,
           "firstTokenMs": 201.0,
+          "peakMemoryMB": 611
+        },
+        {
+          "date": "2026-12-08",
+          "version": "b13074",
+          "tokensPerSec": 35.2,
+          "firstTokenMs": 271.0,
           "peakMemoryMB": 611
         }
       ]
