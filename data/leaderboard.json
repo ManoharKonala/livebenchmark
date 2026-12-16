@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T18:18:06.579Z",
+  "generatedAt": "2026-12-16T11:01:43.674Z",
   "source": "GitHub REST API",
   "rankBy": "health",
   "weights": {
@@ -22,34 +22,34 @@
           "repo": "ggml-org/llama.cpp",
           "url": "https://github.com/ggml-org/llama.cpp",
           "description": "LLM inference in C/C++",
-          "stars": 139283,
-          "forks": 27241,
+          "stars": 139370,
+          "forks": 27273,
           "language": "C++",
           "archived": false,
-          "pushedAt": "2026-12-15T17:43:27Z",
+          "pushedAt": "2026-12-16T10:52:51Z",
           "stale": false,
-          "starsDelta": 67,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 87,
+          "deltaSince": "2026-12-15",
           "prevRank": 1,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 2349,
-              "authors": 52,
-              "topAuthorShare": 0.11,
+              "commits90d": 2344,
+              "authors": 50,
+              "topAuthorShare": 0.14,
               "releases365": 100,
               "releasesCapped": true,
               "hasReleases": true,
               "daysSinceRelease": 0,
-              "issuesOpened": 1385,
-              "issuesClosed": 1160,
-              "issueCloseRate": 0.838,
-              "prsOpened": 3324,
-              "prsMerged": 1968,
-              "prMergeRate": 0.592,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 176.7,
-              "momentumDays": 12
+              "issuesOpened": 1376,
+              "issuesClosed": 1147,
+              "issueCloseRate": 0.834,
+              "prsOpened": 3321,
+              "prsMerged": 1976,
+              "prMergeRate": 0.595,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 169.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 77.8,
@@ -126,239 +126,14 @@
               "date": "2026-12-15",
               "stars": 139283,
               "score": 88.1
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 139370,
+              "score": 88.1
             }
           ],
           "rank": 1,
-          "rankDelta": 0
-        },
-        {
-          "name": "Transformers",
-          "id": 155220641,
-          "repo": "huggingface/transformers",
-          "url": "https://github.com/huggingface/transformers",
-          "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-          "stars": 169867,
-          "forks": 35505,
-          "language": "Python",
-          "archived": false,
-          "pushedAt": "2026-12-15T18:04:41Z",
-          "stale": false,
-          "starsDelta": 59,
-          "deltaSince": "2026-12-14",
-          "prevRank": 2,
-          "health": {
-            "stale": false,
-            "metrics": {
-              "commits90d": 1394,
-              "authors": 53,
-              "topAuthorShare": 0.09,
-              "releases365": 56,
-              "releasesCapped": false,
-              "hasReleases": true,
-              "daysSinceRelease": 4,
-              "issuesOpened": 567,
-              "issuesClosed": 491,
-              "issueCloseRate": 0.866,
-              "prsOpened": 2102,
-              "prsMerged": 1156,
-              "prMergeRate": 0.55,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 23.3,
-              "momentumDays": 12
-            },
-            "pct": {
-              "commits": 66.7,
-              "contributors": 88.9,
-              "issues": 100,
-              "prs": 75,
-              "cadence": 77.8,
-              "recency": 77.8,
-              "momentum": 66.7
-            },
-            "score": 78.5
-          },
-          "history": [
-            {
-              "date": "2026-12-03",
-              "stars": 169588
-            },
-            {
-              "date": "2026-12-04",
-              "stars": 169622,
-              "score": 77.9
-            },
-            {
-              "date": "2026-12-05",
-              "stars": 169632,
-              "score": 77.4
-            },
-            {
-              "date": "2026-12-06",
-              "stars": 169668,
-              "score": 76.5
-            },
-            {
-              "date": "2026-12-07",
-              "stars": 169712,
-              "score": 77.4
-            },
-            {
-              "date": "2026-12-08",
-              "stars": 169741,
-              "score": 77.9
-            },
-            {
-              "date": "2026-12-09",
-              "stars": 169795,
-              "score": 76.8
-            },
-            {
-              "date": "2026-12-10",
-              "stars": 169764,
-              "score": 76.8
-            },
-            {
-              "date": "2026-12-11",
-              "stars": 169788,
-              "score": 76.8
-            },
-            {
-              "date": "2026-12-12",
-              "stars": 169747,
-              "score": 78.5
-            },
-            {
-              "date": "2026-12-13",
-              "stars": 169778,
-              "score": 77.6
-            },
-            {
-              "date": "2026-12-14",
-              "stars": 169808,
-              "score": 77.9
-            },
-            {
-              "date": "2026-12-15",
-              "stars": 169867,
-              "score": 78.5
-            }
-          ],
-          "rank": 2,
-          "rankDelta": 0
-        },
-        {
-          "name": "vLLM",
-          "id": 599547518,
-          "repo": "vllm-project/vllm",
-          "url": "https://github.com/vllm-project/vllm",
-          "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-          "stars": 98887,
-          "forks": 26272,
-          "language": "Python",
-          "archived": false,
-          "pushedAt": "2026-12-15T17:56:51Z",
-          "stale": false,
-          "starsDelta": 25,
-          "deltaSince": "2026-12-14",
-          "prevRank": 3,
-          "health": {
-            "stale": false,
-            "metrics": {
-              "commits90d": 6234,
-              "authors": 83,
-              "topAuthorShare": 0.03,
-              "releases365": 33,
-              "releasesCapped": false,
-              "hasReleases": true,
-              "daysSinceRelease": 7,
-              "issuesOpened": 2553,
-              "issuesClosed": 901,
-              "issueCloseRate": 0.353,
-              "prsOpened": 12601,
-              "prsMerged": 5534,
-              "prMergeRate": 0.439,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 62.3,
-              "momentumDays": 12
-            },
-            "pct": {
-              "commits": 100,
-              "contributors": 100,
-              "issues": 55.6,
-              "prs": 62.5,
-              "cadence": 55.6,
-              "recency": 66.7,
-              "momentum": 77.8
-            },
-            "score": 76.6
-          },
-          "history": [
-            {
-              "date": "2026-12-03",
-              "stars": 98140
-            },
-            {
-              "date": "2026-12-04",
-              "stars": 98192,
-              "score": 75.5
-            },
-            {
-              "date": "2026-12-05",
-              "stars": 98228,
-              "score": 75.5
-            },
-            {
-              "date": "2026-12-06",
-              "stars": 98280,
-              "score": 75.5
-            },
-            {
-              "date": "2026-12-07",
-              "stars": 98356,
-              "score": 75.5
-            },
-            {
-              "date": "2026-12-08",
-              "stars": 98460,
-              "score": 75.5
-            },
-            {
-              "date": "2026-12-09",
-              "stars": 98543,
-              "score": 78.8
-            },
-            {
-              "date": "2026-12-10",
-              "stars": 98594,
-              "score": 78.8
-            },
-            {
-              "date": "2026-12-11",
-              "stars": 98655,
-              "score": 78
-            },
-            {
-              "date": "2026-12-12",
-              "stars": 98703,
-              "score": 77.7
-            },
-            {
-              "date": "2026-12-13",
-              "stars": 98770,
-              "score": 77.7
-            },
-            {
-              "date": "2026-12-14",
-              "stars": 98862,
-              "score": 77.7
-            },
-            {
-              "date": "2026-12-15",
-              "stars": 98887,
-              "score": 76.6
-            }
-          ],
-          "rank": 3,
           "rankDelta": 0
         },
         {
@@ -367,45 +142,45 @@
           "repo": "mudler/LocalAI",
           "url": "https://github.com/mudler/LocalAI",
           "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-          "stars": 50897,
-          "forks": 4702,
+          "stars": 50910,
+          "forks": 4704,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-15T17:55:20Z",
+          "pushedAt": "2026-12-16T10:01:43Z",
           "stale": false,
-          "starsDelta": 27,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 13,
+          "deltaSince": "2026-12-15",
           "prevRank": 4,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 4427,
-              "authors": 8,
-              "topAuthorShare": 0.75,
-              "releases365": 53,
+              "commits90d": 4513,
+              "authors": 21,
+              "topAuthorShare": 0.43,
+              "releases365": 54,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 10,
-              "issuesOpened": 139,
-              "issuesClosed": 106,
-              "issueCloseRate": 0.763,
-              "prsOpened": 1425,
-              "prsMerged": 918,
-              "prMergeRate": 0.644,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 18.2,
-              "momentumDays": 12
+              "daysSinceRelease": 1,
+              "issuesOpened": 136,
+              "issuesClosed": 103,
+              "issueCloseRate": 0.757,
+              "prsOpened": 1439,
+              "prsMerged": 925,
+              "prMergeRate": 0.643,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 17.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 88.9,
-              "contributors": 55.6,
+              "contributors": 66.7,
               "issues": 77.8,
               "prs": 100,
               "cadence": 66.7,
-              "recency": 55.6,
+              "recency": 88.9,
               "momentum": 55.6
             },
-            "score": 73.4
+            "score": 78.4
           },
           "history": [
             {
@@ -471,10 +246,255 @@
               "date": "2026-12-15",
               "stars": 50897,
               "score": 73.4
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 50910,
+              "score": 78.4
+            }
+          ],
+          "rank": 2,
+          "rankDelta": 2
+        },
+        {
+          "name": "Transformers",
+          "id": 155220641,
+          "repo": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
+          "stars": 169893,
+          "forks": 35511,
+          "language": "Python",
+          "archived": false,
+          "pushedAt": "2026-12-16T10:57:16Z",
+          "stale": false,
+          "starsDelta": 26,
+          "deltaSince": "2026-12-15",
+          "prevRank": 2,
+          "health": {
+            "stale": false,
+            "metrics": {
+              "commits90d": 1391,
+              "authors": 56,
+              "topAuthorShare": 0.09,
+              "releases365": 56,
+              "releasesCapped": false,
+              "hasReleases": true,
+              "daysSinceRelease": 5,
+              "issuesOpened": 573,
+              "issuesClosed": 492,
+              "issueCloseRate": 0.859,
+              "prsOpened": 2124,
+              "prsMerged": 1162,
+              "prMergeRate": 0.547,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 23.5,
+              "momentumDays": 13
+            },
+            "pct": {
+              "commits": 66.7,
+              "contributors": 88.9,
+              "issues": 100,
+              "prs": 75,
+              "cadence": 77.8,
+              "recency": 66.7,
+              "momentum": 66.7
+            },
+            "score": 77.4
+          },
+          "history": [
+            {
+              "date": "2026-12-03",
+              "stars": 169588
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 169622,
+              "score": 77.9
+            },
+            {
+              "date": "2026-12-05",
+              "stars": 169632,
+              "score": 77.4
+            },
+            {
+              "date": "2026-12-06",
+              "stars": 169668,
+              "score": 76.5
+            },
+            {
+              "date": "2026-12-07",
+              "stars": 169712,
+              "score": 77.4
+            },
+            {
+              "date": "2026-12-08",
+              "stars": 169741,
+              "score": 77.9
+            },
+            {
+              "date": "2026-12-09",
+              "stars": 169795,
+              "score": 76.8
+            },
+            {
+              "date": "2026-12-10",
+              "stars": 169764,
+              "score": 76.8
+            },
+            {
+              "date": "2026-12-11",
+              "stars": 169788,
+              "score": 76.8
+            },
+            {
+              "date": "2026-12-12",
+              "stars": 169747,
+              "score": 78.5
+            },
+            {
+              "date": "2026-12-13",
+              "stars": 169778,
+              "score": 77.6
+            },
+            {
+              "date": "2026-12-14",
+              "stars": 169808,
+              "score": 77.9
+            },
+            {
+              "date": "2026-12-15",
+              "stars": 169867,
+              "score": 78.5
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 169893,
+              "score": 77.4
+            }
+          ],
+          "rank": 3,
+          "rankDelta": -1
+        },
+        {
+          "name": "vLLM",
+          "id": 599547518,
+          "repo": "vllm-project/vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "stars": 98935,
+          "forks": 26312,
+          "language": "Python",
+          "archived": false,
+          "pushedAt": "2026-12-16T10:50:18Z",
+          "stale": false,
+          "starsDelta": 48,
+          "deltaSince": "2026-12-15",
+          "prevRank": 3,
+          "health": {
+            "stale": false,
+            "metrics": {
+              "commits90d": 6251,
+              "authors": 79,
+              "topAuthorShare": 0.04,
+              "releases365": 33,
+              "releasesCapped": false,
+              "hasReleases": true,
+              "daysSinceRelease": 8,
+              "issuesOpened": 2565,
+              "issuesClosed": 908,
+              "issueCloseRate": 0.354,
+              "prsOpened": 12696,
+              "prsMerged": 5583,
+              "prMergeRate": 0.44,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 61.2,
+              "momentumDays": 13
+            },
+            "pct": {
+              "commits": 100,
+              "contributors": 100,
+              "issues": 55.6,
+              "prs": 62.5,
+              "cadence": 55.6,
+              "recency": 55.6,
+              "momentum": 77.8
+            },
+            "score": 75.5
+          },
+          "history": [
+            {
+              "date": "2026-12-03",
+              "stars": 98140
+            },
+            {
+              "date": "2026-12-04",
+              "stars": 98192,
+              "score": 75.5
+            },
+            {
+              "date": "2026-12-05",
+              "stars": 98228,
+              "score": 75.5
+            },
+            {
+              "date": "2026-12-06",
+              "stars": 98280,
+              "score": 75.5
+            },
+            {
+              "date": "2026-12-07",
+              "stars": 98356,
+              "score": 75.5
+            },
+            {
+              "date": "2026-12-08",
+              "stars": 98460,
+              "score": 75.5
+            },
+            {
+              "date": "2026-12-09",
+              "stars": 98543,
+              "score": 78.8
+            },
+            {
+              "date": "2026-12-10",
+              "stars": 98594,
+              "score": 78.8
+            },
+            {
+              "date": "2026-12-11",
+              "stars": 98655,
+              "score": 78
+            },
+            {
+              "date": "2026-12-12",
+              "stars": 98703,
+              "score": 77.7
+            },
+            {
+              "date": "2026-12-13",
+              "stars": 98770,
+              "score": 77.7
+            },
+            {
+              "date": "2026-12-14",
+              "stars": 98862,
+              "score": 77.7
+            },
+            {
+              "date": "2026-12-15",
+              "stars": 98887,
+              "score": 76.6
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 98935,
+              "score": 75.5
             }
           ],
           "rank": 4,
-          "rankDelta": 0
+          "rankDelta": -1
         },
         {
           "name": "Ollama",
@@ -482,45 +502,45 @@
           "repo": "ollama/ollama",
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-          "stars": 190265,
-          "forks": 19629,
+          "stars": 190347,
+          "forks": 19642,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-15T18:09:42Z",
+          "pushedAt": "2026-12-16T09:02:34Z",
           "stale": false,
-          "starsDelta": 83,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 82,
+          "deltaSince": "2026-12-15",
           "prevRank": 5,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 375,
-              "authors": 17,
-              "topAuthorShare": 0.32,
+              "commits90d": 377,
+              "authors": 16,
+              "topAuthorShare": 0.31,
               "releases365": 100,
               "releasesCapped": true,
               "hasReleases": true,
-              "daysSinceRelease": 1,
-              "issuesOpened": 632,
-              "issuesClosed": 320,
-              "issueCloseRate": 0.506,
-              "prsOpened": 1235,
+              "daysSinceRelease": 2,
+              "issuesOpened": 626,
+              "issuesClosed": 315,
+              "issueCloseRate": 0.503,
+              "prsOpened": 1242,
               "prsMerged": 282,
-              "prMergeRate": 0.228,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 104.1,
-              "momentumDays": 12
+              "prMergeRate": 0.227,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 102.4,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 55.6,
-              "contributors": 66.7,
+              "contributors": 55.6,
               "issues": 66.7,
               "prs": 50,
               "cadence": 94.4,
-              "recency": 88.9,
+              "recency": 77.8,
               "momentum": 88.9
             },
-            "score": 70.3
+            "score": 67.5
           },
           "history": [
             {
@@ -586,6 +606,11 @@
               "date": "2026-12-15",
               "stars": 190265,
               "score": 70.3
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 190347,
+              "score": 67.5
             }
           ],
           "rank": 5,
@@ -597,14 +622,14 @@
           "repo": "oobabooga/textgen",
           "url": "https://github.com/oobabooga/textgen",
           "description": "Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.",
-          "stars": 47764,
-          "forks": 5984,
+          "stars": 47767,
+          "forks": 5986,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-08-17T17:38:16Z",
           "stale": false,
-          "starsDelta": 2,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 3,
+          "deltaSince": "2026-12-15",
           "prevRank": 6,
           "health": {
             "stale": false,
@@ -615,16 +640,16 @@
               "releases365": 23,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 209,
+              "daysSinceRelease": 210,
               "issuesOpened": 8,
               "issuesClosed": 1,
               "issueCloseRate": 0.125,
-              "prsOpened": 30,
+              "prsOpened": 31,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 0.6,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 0.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 22.2,
@@ -701,6 +726,11 @@
               "date": "2026-12-15",
               "stars": 47764,
               "score": 29.5
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 47767,
+              "score": 29.5
             }
           ],
           "rank": 6,
@@ -712,14 +742,14 @@
           "repo": "lm-sys/FastChat",
           "url": "https://github.com/lm-sys/FastChat",
           "description": "An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.",
-          "stars": 39555,
-          "forks": 4760,
+          "stars": 39556,
+          "forks": 4761,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-05-01T00:25:53Z",
           "stale": false,
           "starsDelta": 1,
-          "deltaSince": "2026-12-14",
+          "deltaSince": "2026-12-15",
           "prevRank": 7,
           "health": {
             "stale": false,
@@ -730,16 +760,16 @@
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 1038,
-              "issuesOpened": 21,
+              "daysSinceRelease": 1039,
+              "issuesOpened": 20,
               "issuesClosed": 4,
-              "issueCloseRate": 0.19,
+              "issueCloseRate": 0.2,
               "prsOpened": 8,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 0.4,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 0.5,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 22.2,
@@ -816,6 +846,11 @@
               "date": "2026-12-15",
               "stars": 39555,
               "score": 26.1
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 39556,
+              "score": 26.1
             }
           ],
           "rank": 7,
@@ -827,14 +862,14 @@
           "repo": "nomic-ai/gpt4all",
           "url": "https://github.com/nomic-ai/gpt4all",
           "description": "GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.",
-          "stars": 77326,
-          "forks": 8254,
+          "stars": 77328,
+          "forks": 8253,
           "language": "C++",
           "archived": false,
           "pushedAt": "2025-05-27T20:05:19Z",
           "stale": false,
-          "starsDelta": -2,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 2,
+          "deltaSince": "2026-12-15",
           "prevRank": 8,
           "health": {
             "stale": false,
@@ -852,9 +887,9 @@
               "prsOpened": 1,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -0.4,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -0.2,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 22.2,
@@ -863,9 +898,9 @@
               "prs": 18.8,
               "cadence": 16.7,
               "recency": 33.3,
-              "momentum": 11.1
+              "momentum": 16.7
             },
-            "score": 18.1
+            "score": 18.9
           },
           "history": [
             {
@@ -931,6 +966,11 @@
               "date": "2026-12-15",
               "stars": 77326,
               "score": 18.1
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 77328,
+              "score": 18.9
             }
           ],
           "rank": 8,
@@ -942,14 +982,14 @@
           "repo": "zai-org/ChatGLM-6B",
           "url": "https://github.com/zai-org/ChatGLM-6B",
           "description": "ChatGLM-6B: An Open Bilingual Dialogue Language Model | 开源双语对话语言模型",
-          "stars": 40800,
-          "forks": 5072,
+          "stars": 40795,
+          "forks": 5070,
           "language": "Python",
           "archived": false,
           "pushedAt": "2024-06-27T04:05:25Z",
           "stale": false,
-          "starsDelta": -2,
-          "deltaSince": "2026-12-14",
+          "starsDelta": -5,
+          "deltaSince": "2026-12-15",
           "prevRank": 9,
           "health": {
             "stale": false,
@@ -967,9 +1007,9 @@
               "prsOpened": 1,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -1.6,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -1.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 22.2,
@@ -1046,6 +1086,11 @@
               "date": "2026-12-15",
               "stars": 40800,
               "score": 17.8
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 40795,
+              "score": 17.8
             }
           ],
           "rank": 9,
@@ -1057,14 +1102,14 @@
           "repo": "tatsu-lab/stanford_alpaca",
           "url": "https://github.com/tatsu-lab/stanford_alpaca",
           "description": "Code and documentation to train Stanford's Alpaca models, and generate the data.",
-          "stars": 30209,
+          "stars": 30207,
           "forks": 3941,
           "language": "Python",
           "archived": false,
           "pushedAt": "2024-07-17T09:43:05Z",
           "stale": false,
-          "starsDelta": 0,
-          "deltaSince": "2026-12-14",
+          "starsDelta": -2,
+          "deltaSince": "2026-12-15",
           "prevRank": 10,
           "health": {
             "stale": false,
@@ -1082,9 +1127,9 @@
               "prsOpened": 0,
               "prsMerged": 0,
               "prMergeRate": null,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -0.1,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -0.2,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 22.2,
@@ -1093,9 +1138,9 @@
               "prs": null,
               "cadence": 16.7,
               "recency": 5.6,
-              "momentum": 22.2
+              "momentum": 16.7
             },
-            "score": 16.7
+            "score": 15.7
           },
           "history": [
             {
@@ -1161,6 +1206,11 @@
               "date": "2026-12-15",
               "stars": 30209,
               "score": 16.7
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 30207,
+              "score": 15.7
             }
           ],
           "rank": 10,
@@ -1178,34 +1228,34 @@
           "repo": "langchain-ai/langchain",
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
-          "stars": 150825,
-          "forks": 25304,
+          "stars": 150852,
+          "forks": 25307,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-15T17:01:55Z",
+          "pushedAt": "2026-12-16T08:12:36Z",
           "stale": false,
-          "starsDelta": 43,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 27,
+          "deltaSince": "2026-12-15",
           "prevRank": 1,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 653,
-              "authors": 21,
-              "topAuthorShare": 0.21,
+              "commits90d": 655,
+              "authors": 20,
+              "topAuthorShare": 0.22,
               "releases365": 100,
               "releasesCapped": true,
               "hasReleases": true,
               "daysSinceRelease": 1,
-              "issuesOpened": 697,
-              "issuesClosed": 408,
-              "issueCloseRate": 0.585,
-              "prsOpened": 1431,
-              "prsMerged": 609,
-              "prMergeRate": 0.426,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 38.8,
-              "momentumDays": 12
+              "issuesOpened": 686,
+              "issuesClosed": 403,
+              "issueCloseRate": 0.587,
+              "prsOpened": 1428,
+              "prsMerged": 607,
+              "prMergeRate": 0.425,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 37.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 88.9,
@@ -1213,10 +1263,10 @@
               "issues": 75,
               "prs": 87.5,
               "cadence": 88.9,
-              "recency": 88.9,
+              "recency": 94.4,
               "momentum": 88.9
             },
-            "score": 84.9
+            "score": 85.5
           },
           "history": [
             {
@@ -1282,6 +1332,11 @@
               "date": "2026-12-15",
               "stars": 150825,
               "score": 84.9
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 150852,
+              "score": 85.5
             }
           ],
           "rank": 1,
@@ -1293,34 +1348,34 @@
           "repo": "Significant-Gravitas/AutoGPT",
           "url": "https://github.com/Significant-Gravitas/AutoGPT",
           "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-          "stars": 188525,
-          "forks": 45784,
+          "stars": 188535,
+          "forks": 45782,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-15T18:14:44Z",
+          "pushedAt": "2026-12-16T10:33:04Z",
           "stale": false,
-          "starsDelta": 17,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 10,
+          "deltaSince": "2026-12-15",
           "prevRank": 2,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 2002,
+              "commits90d": 1992,
               "authors": 13,
               "topAuthorShare": 0.55,
               "releases365": 51,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 6,
-              "issuesOpened": 369,
+              "daysSinceRelease": 7,
+              "issuesOpened": 371,
               "issuesClosed": 280,
-              "issueCloseRate": 0.759,
-              "prsOpened": 2318,
-              "prsMerged": 1726,
-              "prMergeRate": 0.745,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 21.2,
-              "momentumDays": 12
+              "issueCloseRate": 0.755,
+              "prsOpened": 2324,
+              "prsMerged": 1733,
+              "prMergeRate": 0.746,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 20.3,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 100,
@@ -1397,6 +1452,11 @@
               "date": "2026-12-15",
               "stars": 188525,
               "score": 79.8
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 188535,
+              "score": 79.8
             }
           ],
           "rank": 2,
@@ -1408,34 +1468,34 @@
           "repo": "crewAIInc/crewAI",
           "url": "https://github.com/crewAIInc/crewAI",
           "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
-          "stars": 61912,
-          "forks": 9528,
+          "stars": 61944,
+          "forks": 9537,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-15T15:56:36Z",
+          "pushedAt": "2026-12-16T10:31:55Z",
           "stale": false,
-          "starsDelta": 48,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 32,
+          "deltaSince": "2026-12-15",
           "prevRank": 3,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 516,
+              "commits90d": 512,
               "authors": 34,
-              "topAuthorShare": 0.28,
+              "topAuthorShare": 0.27,
               "releases365": 100,
               "releasesCapped": true,
               "hasReleases": true,
-              "daysSinceRelease": 4,
-              "issuesOpened": 829,
-              "issuesClosed": 695,
-              "issueCloseRate": 0.838,
-              "prsOpened": 1587,
-              "prsMerged": 472,
-              "prMergeRate": 0.297,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 35.8,
-              "momentumDays": 12
+              "daysSinceRelease": 5,
+              "issuesOpened": 840,
+              "issuesClosed": 705,
+              "issueCloseRate": 0.839,
+              "prsOpened": 1582,
+              "prsMerged": 476,
+              "prMergeRate": 0.301,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 35.5,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 77.8,
@@ -1512,6 +1572,11 @@
               "date": "2026-12-15",
               "stars": 61912,
               "score": 79.7
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 61944,
+              "score": 79.7
             }
           ],
           "rank": 3,
@@ -1523,14 +1588,14 @@
           "repo": "langchain-ai/langgraph",
           "url": "https://github.com/langchain-ai/langgraph",
           "description": "Build resilient agents.",
-          "stars": 46355,
-          "forks": 8062,
+          "stars": 46385,
+          "forks": 8069,
           "language": "Python",
           "archived": false,
-          "pushedAt": "2026-12-15T17:57:09Z",
+          "pushedAt": "2026-12-15T18:57:53Z",
           "stale": false,
-          "starsDelta": 46,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 30,
+          "deltaSince": "2026-12-15",
           "prevRank": 4,
           "health": {
             "stale": false,
@@ -1541,16 +1606,16 @@
               "releases365": 100,
               "releasesCapped": true,
               "hasReleases": true,
-              "daysSinceRelease": 0,
-              "issuesOpened": 312,
-              "issuesClosed": 125,
-              "issueCloseRate": 0.401,
-              "prsOpened": 722,
+              "daysSinceRelease": 1,
+              "issuesOpened": 311,
+              "issuesClosed": 124,
+              "issueCloseRate": 0.399,
+              "prsOpened": 723,
               "prsMerged": 263,
               "prMergeRate": 0.364,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 47.5,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 46.2,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 66.7,
@@ -1558,10 +1623,10 @@
               "issues": 37.5,
               "prs": 62.5,
               "cadence": 88.9,
-              "recency": 100,
+              "recency": 94.4,
               "momentum": 100
             },
-            "score": 72.2
+            "score": 71.7
           },
           "history": [
             {
@@ -1627,6 +1692,11 @@
               "date": "2026-12-15",
               "stars": 46355,
               "score": 72.2
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 46385,
+              "score": 71.7
             }
           ],
           "rank": 4,
@@ -1638,34 +1708,34 @@
           "repo": "microsoft/semantic-kernel",
           "url": "https://github.com/microsoft/semantic-kernel",
           "description": "Integrate cutting-edge LLM technology quickly and easily into your apps",
-          "stars": 28880,
-          "forks": 4928,
+          "stars": 28883,
+          "forks": 4930,
           "language": "C#",
           "archived": false,
-          "pushedAt": "2026-12-15T00:20:06Z",
+          "pushedAt": "2026-12-15T20:13:07Z",
           "stale": false,
-          "starsDelta": 0,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 3,
+          "deltaSince": "2026-12-15",
           "prevRank": 5,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 166,
+              "commits90d": 167,
               "authors": 54,
-              "topAuthorShare": 0.09,
+              "topAuthorShare": 0.1,
               "releases365": 38,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 7,
-              "issuesOpened": 96,
+              "daysSinceRelease": 8,
+              "issuesOpened": 94,
               "issuesClosed": 41,
-              "issueCloseRate": 0.427,
-              "prsOpened": 368,
-              "prsMerged": 147,
-              "prMergeRate": 0.399,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 3.9,
-              "momentumDays": 12
+              "issueCloseRate": 0.436,
+              "prsOpened": 370,
+              "prsMerged": 145,
+              "prMergeRate": 0.392,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 3.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 55.6,
@@ -1742,6 +1812,11 @@
               "date": "2026-12-15",
               "stars": 28880,
               "score": 62.7
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 28883,
+              "score": 62.7
             }
           ],
           "rank": 5,
@@ -1753,14 +1828,14 @@
           "repo": "microsoft/autogen",
           "url": "https://github.com/microsoft/autogen",
           "description": "A programming framework for agentic AI",
-          "stars": 62004,
-          "forks": 9473,
+          "stars": 62001,
+          "forks": 9472,
           "language": "Python",
           "archived": true,
           "pushedAt": "2026-11-12T10:19:36Z",
           "stale": false,
-          "starsDelta": 2,
-          "deltaSince": "2026-12-14",
+          "starsDelta": -3,
+          "deltaSince": "2026-12-15",
           "prevRank": 6,
           "health": {
             "stale": false,
@@ -1771,16 +1846,16 @@
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 441,
+              "daysSinceRelease": 442,
               "issuesOpened": 48,
               "issuesClosed": 6,
               "issueCloseRate": 0.125,
-              "prsOpened": 126,
+              "prsOpened": 129,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 2.8,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 2.4,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 44.4,
@@ -1857,6 +1932,11 @@
               "date": "2026-12-15",
               "stars": 62004,
               "score": 33.8
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 62001,
+              "score": 33.8
             }
           ],
           "rank": 6,
@@ -1868,14 +1948,14 @@
           "repo": "FoundationAgents/MetaGPT",
           "url": "https://github.com/FoundationAgents/MetaGPT",
           "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
-          "stars": 71756,
-          "forks": 9158,
+          "stars": 71771,
+          "forks": 9160,
           "language": "Python",
           "archived": false,
           "pushedAt": "2026-01-21T10:12:33Z",
           "stale": false,
-          "starsDelta": 48,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 15,
+          "deltaSince": "2026-12-15",
           "prevRank": 7,
           "health": {
             "stale": false,
@@ -1886,16 +1966,16 @@
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 646,
+              "daysSinceRelease": 647,
               "issuesOpened": 19,
-              "issuesClosed": 10,
-              "issueCloseRate": 0.526,
+              "issuesClosed": 11,
+              "issueCloseRate": 0.579,
               "prsOpened": 49,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 15.8,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 15.7,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 16.7,
@@ -1972,6 +2052,11 @@
               "date": "2026-12-15",
               "stars": 71756,
               "score": 31.9
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 71771,
+              "score": 31.9
             }
           ],
           "rank": 7,
@@ -1989,8 +2074,8 @@
           "archived": false,
           "pushedAt": "2025-01-22T22:14:07Z",
           "stale": false,
-          "starsDelta": -4,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 0,
+          "deltaSince": "2026-12-15",
           "prevRank": 8,
           "health": {
             "stale": false,
@@ -2001,16 +2086,16 @@
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 1064,
+              "daysSinceRelease": 1065,
               "issuesOpened": 8,
               "issuesClosed": 0,
               "issueCloseRate": 0,
-              "prsOpened": 7,
+              "prsOpened": 6,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 0.6,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 0.5,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 16.7,
@@ -2087,6 +2172,11 @@
               "date": "2026-12-15",
               "stars": 17762,
               "score": 17.4
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 17762,
+              "score": 17.4
             }
           ],
           "rank": 8,
@@ -2105,8 +2195,8 @@
           "pushedAt": "2026-01-31T05:05:45Z",
           "stale": false,
           "starsDelta": 0,
-          "deltaSince": "2026-12-14",
-          "prevRank": 10,
+          "deltaSince": "2026-12-15",
+          "prevRank": 9,
           "health": {
             "stale": false,
             "metrics": {
@@ -2123,9 +2213,9 @@
               "prsOpened": 3,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
+              "window": "2026-08-18..2026-11-16",
               "momentum": 0,
-              "momentumDays": 12
+              "momentumDays": 13
             },
             "pct": {
               "commits": 16.7,
@@ -2202,10 +2292,15 @@
               "date": "2026-12-15",
               "stars": 22364,
               "score": 13.5
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 22364,
+              "score": 13.5
             }
           ],
           "rank": 9,
-          "rankDelta": 1
+          "rankDelta": 0
         },
         {
           "name": "AgentGPT",
@@ -2213,15 +2308,15 @@
           "repo": "reworkd/AgentGPT",
           "url": "https://github.com/reworkd/AgentGPT",
           "description": "🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.",
-          "stars": 36262,
-          "forks": 9135,
+          "stars": 36265,
+          "forks": 9134,
           "language": "TypeScript",
           "archived": true,
           "pushedAt": "2025-04-29T01:19:32Z",
           "stale": false,
-          "starsDelta": -6,
-          "deltaSince": "2026-12-14",
-          "prevRank": 9,
+          "starsDelta": 3,
+          "deltaSince": "2026-12-15",
+          "prevRank": 10,
           "health": {
             "stale": false,
             "metrics": {
@@ -2238,9 +2333,9 @@
               "prsOpened": 0,
               "prsMerged": 0,
               "prMergeRate": null,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -0.5,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -0.2,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 16.7,
@@ -2317,10 +2412,15 @@
               "date": "2026-12-15",
               "stars": 36262,
               "score": 13.1
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 36265,
+              "score": 13.1
             }
           ],
           "rank": 10,
-          "rankDelta": -1
+          "rankDelta": 0
         }
       ]
     },
@@ -2334,34 +2434,34 @@
           "repo": "zed-industries/zed",
           "url": "https://github.com/zed-industries/zed",
           "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-          "stars": 96955,
-          "forks": 12150,
+          "stars": 97011,
+          "forks": 12155,
           "language": "Rust",
           "archived": false,
-          "pushedAt": "2026-12-15T17:13:39Z",
+          "pushedAt": "2026-12-16T10:59:45Z",
           "stale": false,
-          "starsDelta": 143,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 56,
+          "deltaSince": "2026-12-15",
           "prevRank": 1,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 1299,
-              "authors": 41,
+              "commits90d": 1287,
+              "authors": 43,
               "topAuthorShare": 0.21,
               "releases365": 100,
               "releasesCapped": true,
               "hasReleases": true,
-              "daysSinceRelease": 6,
-              "issuesOpened": 1185,
-              "issuesClosed": 694,
-              "issueCloseRate": 0.586,
-              "prsOpened": 2319,
-              "prsMerged": 1382,
+              "daysSinceRelease": 7,
+              "issuesOpened": 1181,
+              "issuesClosed": 687,
+              "issueCloseRate": 0.582,
+              "prsOpened": 2314,
+              "prsMerged": 1379,
               "prMergeRate": 0.596,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 53.3,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 53.5,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 88.9,
@@ -2438,6 +2538,11 @@
               "date": "2026-12-15",
               "stars": 96955,
               "score": 81.6
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 97011,
+              "score": 81.6
             }
           ],
           "rank": 1,
@@ -2449,45 +2554,45 @@
           "repo": "neovim/neovim",
           "url": "https://github.com/neovim/neovim",
           "description": "Vim-fork focused on extensibility and usability",
-          "stars": 104325,
-          "forks": 7365,
+          "stars": 104337,
+          "forks": 7364,
           "language": "Vim Script",
           "archived": false,
-          "pushedAt": "2026-12-15T16:06:02Z",
+          "pushedAt": "2026-12-16T10:55:05Z",
           "stale": false,
-          "starsDelta": -31,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 12,
+          "deltaSince": "2026-12-15",
           "prevRank": 2,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 889,
+              "commits90d": 890,
               "authors": 15,
-              "topAuthorShare": 0.4,
+              "topAuthorShare": 0.43,
               "releases365": 13,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 1,
-              "issuesOpened": 362,
+              "daysSinceRelease": 0,
+              "issuesOpened": 363,
               "issuesClosed": 228,
-              "issueCloseRate": 0.63,
-              "prsOpened": 1071,
-              "prsMerged": 782,
+              "issueCloseRate": 0.628,
+              "prsOpened": 1075,
+              "prsMerged": 785,
               "prMergeRate": 0.73,
-              "window": "2026-08-17..2026-11-15",
+              "window": "2026-08-18..2026-11-16",
               "momentum": 11.2,
-              "momentumDays": 12
+              "momentumDays": 13
             },
             "pct": {
               "commits": 77.8,
               "contributors": 50,
               "issues": 75,
-              "prs": 100,
+              "prs": 85.7,
               "cadence": 77.8,
-              "recency": 88.9,
+              "recency": 100,
               "momentum": 88.9
             },
-            "score": 79.3
+            "score": 78.3
           },
           "history": [
             {
@@ -2553,6 +2658,11 @@
               "date": "2026-12-15",
               "stars": 104325,
               "score": 79.3
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 104337,
+              "score": 78.3
             }
           ],
           "rank": 2,
@@ -2564,45 +2674,45 @@
           "repo": "microsoft/vscode",
           "url": "https://github.com/microsoft/vscode",
           "description": "Visual Studio Code",
-          "stars": 194377,
-          "forks": 43816,
+          "stars": 194407,
+          "forks": 43810,
           "language": "TypeScript",
           "archived": false,
-          "pushedAt": "2026-12-15T18:14:10Z",
+          "pushedAt": "2026-12-16T10:58:45Z",
           "stale": false,
-          "starsDelta": -1200,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 30,
+          "deltaSince": "2026-12-15",
           "prevRank": 3,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 8424,
-              "authors": 23,
-              "topAuthorShare": 0.35,
+              "commits90d": 8471,
+              "authors": 17,
+              "topAuthorShare": 0.26,
               "releases365": 73,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 0,
-              "issuesOpened": 8362,
-              "issuesClosed": 5153,
-              "issueCloseRate": 0.616,
-              "prsOpened": 8750,
-              "prsMerged": 6347,
-              "prMergeRate": 0.725,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -112.5,
-              "momentumDays": 12
+              "daysSinceRelease": 1,
+              "issuesOpened": 8354,
+              "issuesClosed": 5127,
+              "issueCloseRate": 0.614,
+              "prsOpened": 8802,
+              "prsMerged": 6388,
+              "prMergeRate": 0.726,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -101.5,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 100,
-              "contributors": 77.8,
+              "contributors": 72.2,
               "issues": 62.5,
-              "prs": 85.7,
+              "prs": 71.4,
               "cadence": 88.9,
-              "recency": 100,
+              "recency": 88.9,
               "momentum": 0
             },
-            "score": 72.8
+            "score": 68.7
           },
           "history": [
             {
@@ -2668,6 +2778,11 @@
               "date": "2026-12-15",
               "stars": 194377,
               "score": 72.8
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 194407,
+              "score": 68.7
             }
           ],
           "rank": 3,
@@ -2679,21 +2794,21 @@
           "repo": "mawww/kakoune",
           "url": "https://github.com/mawww/kakoune",
           "description": "mawww's experiment for a better code editor",
-          "stars": 11181,
+          "stars": 11182,
           "forks": 789,
           "language": "C++",
           "archived": false,
           "pushedAt": "2026-11-25T09:09:52Z",
           "stale": false,
-          "starsDelta": 2,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 1,
+          "deltaSince": "2026-12-15",
           "prevRank": 4,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 53,
+              "commits90d": 50,
               "authors": 17,
-              "topAuthorShare": 0.377,
+              "topAuthorShare": 0.34,
               "releases365": 2,
               "releasesCapped": false,
               "hasReleases": true,
@@ -2701,23 +2816,23 @@
               "issuesOpened": 15,
               "issuesClosed": 5,
               "issueCloseRate": 0.333,
-              "prsOpened": 29,
-              "prsMerged": 21,
-              "prMergeRate": 0.724,
-              "window": "2026-08-17..2026-11-15",
+              "prsOpened": 30,
+              "prsMerged": 22,
+              "prMergeRate": 0.733,
+              "window": "2026-08-18..2026-11-16",
               "momentum": 1.4,
-              "momentumDays": 12
+              "momentumDays": 13
             },
             "pct": {
               "commits": 44.4,
-              "contributors": 66.7,
+              "contributors": 72.2,
               "issues": 25,
-              "prs": 71.4,
+              "prs": 100,
               "cadence": 61.1,
               "recency": 55.6,
               "momentum": 44.4
             },
-            "score": 51.7
+            "score": 56.8
           },
           "history": [
             {
@@ -2783,6 +2898,11 @@
               "date": "2026-12-15",
               "stars": 11181,
               "score": 51.7
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 11182,
+              "score": 56.8
             }
           ],
           "rank": 4,
@@ -2794,34 +2914,34 @@
           "repo": "vim/vim",
           "url": "https://github.com/vim/vim",
           "description": "The official Vim repository",
-          "stars": 41385,
-          "forks": 6253,
+          "stars": 41393,
+          "forks": 6256,
           "language": "Vim Script",
           "archived": false,
-          "pushedAt": "2026-12-14T21:47:05Z",
+          "pushedAt": "2026-12-15T21:49:10Z",
           "stale": false,
-          "starsDelta": 18,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 8,
+          "deltaSince": "2026-12-15",
           "prevRank": 5,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 553,
-              "authors": 35,
-              "topAuthorShare": 0.3,
+              "commits90d": 565,
+              "authors": 33,
+              "topAuthorShare": 0.28,
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": false,
               "daysSinceRelease": null,
-              "issuesOpened": 221,
+              "issuesOpened": 222,
               "issuesClosed": 190,
-              "issueCloseRate": 0.86,
-              "prsOpened": 624,
+              "issueCloseRate": 0.856,
+              "prsOpened": 633,
               "prsMerged": 0,
               "prMergeRate": 0,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -1.4,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -0.7,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 66.7,
@@ -2830,9 +2950,9 @@
               "prs": 0,
               "cadence": 16.7,
               "recency": 5.6,
-              "momentum": 11.1
+              "momentum": 33.3
             },
-            "score": 43.7
+            "score": 47
           },
           "history": [
             {
@@ -2898,6 +3018,11 @@
               "date": "2026-12-15",
               "stars": 41385,
               "score": 43.7
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 41393,
+              "score": 47
             }
           ],
           "rank": 5,
@@ -2910,13 +3035,13 @@
           "url": "https://github.com/micro-editor/micro",
           "description": "A modern and intuitive terminal-based text editor",
           "stars": 30120,
-          "forks": 1421,
+          "forks": 1422,
           "language": "Go",
           "archived": false,
-          "pushedAt": "2026-12-15T00:25:01Z",
+          "pushedAt": "2026-12-16T00:23:22Z",
           "stale": false,
-          "starsDelta": -67,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 0,
+          "deltaSince": "2026-12-15",
           "prevRank": 6,
           "health": {
             "stale": false,
@@ -2927,16 +3052,16 @@
               "releases365": 1,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 349,
-              "issuesOpened": 27,
+              "daysSinceRelease": 350,
+              "issuesOpened": 28,
               "issuesClosed": 10,
-              "issueCloseRate": 0.37,
-              "prsOpened": 63,
-              "prsMerged": 17,
-              "prMergeRate": 0.27,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 4.7,
-              "momentumDays": 12
+              "issueCloseRate": 0.357,
+              "prsOpened": 64,
+              "prsMerged": 18,
+              "prMergeRate": 0.281,
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 4.3,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 33.3,
@@ -3013,6 +3138,11 @@
               "date": "2026-12-15",
               "stars": 30120,
               "score": 43
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 30120,
+              "score": 43
             }
           ],
           "rank": 6,
@@ -3024,21 +3154,21 @@
           "repo": "lapce/lapce",
           "url": "https://github.com/lapce/lapce",
           "description": "Lightning-fast and Powerful Code Editor written in Rust",
-          "stars": 39211,
+          "stars": 39214,
           "forks": 1377,
           "language": "Rust",
           "archived": false,
-          "pushedAt": "2026-12-15T16:59:57Z",
+          "pushedAt": "2026-12-16T10:17:31Z",
           "stale": false,
-          "starsDelta": 8,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 3,
+          "deltaSince": "2026-12-15",
           "prevRank": 7,
           "health": {
             "stale": false,
             "metrics": {
-              "commits90d": 18,
+              "commits90d": 19,
               "authors": 9,
-              "topAuthorShare": 0.167,
+              "topAuthorShare": 0.211,
               "releases365": 2,
               "releasesCapped": false,
               "hasReleases": true,
@@ -3049,9 +3179,9 @@
               "prsOpened": 17,
               "prsMerged": 6,
               "prMergeRate": 0.353,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": 4,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": 3.9,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 22.2,
@@ -3128,6 +3258,11 @@
               "date": "2026-12-15",
               "stars": 39211,
               "score": 37
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 39214,
+              "score": 37
             }
           ],
           "rank": 7,
@@ -3139,14 +3274,14 @@
           "repo": "helix-editor/helix",
           "url": "https://github.com/helix-editor/helix",
           "description": "A post-modern modal text editor.",
-          "stars": 47278,
-          "forks": 4017,
+          "stars": 47283,
+          "forks": 4020,
           "language": "Rust",
           "archived": false,
           "pushedAt": "2026-11-30T06:30:31Z",
           "stale": false,
-          "starsDelta": -59,
-          "deltaSince": "2026-12-14",
+          "starsDelta": 5,
+          "deltaSince": "2026-12-15",
           "prevRank": 8,
           "health": {
             "stale": false,
@@ -3157,16 +3292,16 @@
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 515,
-              "issuesOpened": 68,
-              "issuesClosed": 16,
-              "issueCloseRate": 0.235,
-              "prsOpened": 193,
-              "prsMerged": 5,
-              "prMergeRate": 0.026,
-              "window": "2026-08-17..2026-11-15",
+              "daysSinceRelease": 516,
+              "issuesOpened": 67,
+              "issuesClosed": 15,
+              "issueCloseRate": 0.224,
+              "prsOpened": 196,
+              "prsMerged": 4,
+              "prMergeRate": 0.02,
+              "window": "2026-08-18..2026-11-16",
               "momentum": 5.5,
-              "momentumDays": 12
+              "momentumDays": 13
             },
             "pct": {
               "commits": 55.6,
@@ -3243,6 +3378,11 @@
               "date": "2026-12-15",
               "stars": 47278,
               "score": 35.1
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 47283,
+              "score": 35.1
             }
           ],
           "rank": 8,
@@ -3254,14 +3394,14 @@
           "repo": "xi-editor/xi-editor",
           "url": "https://github.com/xi-editor/xi-editor",
           "description": "A modern editor with a backend written in Rust.",
-          "stars": 19782,
+          "stars": 19780,
           "forks": 706,
           "language": "Rust",
           "archived": false,
           "pushedAt": "2024-03-19T00:11:37Z",
           "stale": false,
-          "starsDelta": -1,
-          "deltaSince": "2026-12-14",
+          "starsDelta": -2,
+          "deltaSince": "2026-12-15",
           "prevRank": 9,
           "health": {
             "stale": false,
@@ -3279,9 +3419,9 @@
               "prsOpened": 0,
               "prsMerged": 0,
               "prMergeRate": null,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -0.7,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -0.8,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 5.6,
@@ -3290,9 +3430,9 @@
               "prs": null,
               "cadence": 16.7,
               "recency": 5.6,
-              "momentum": 33.3
+              "momentum": 22.2
             },
-            "score": 28.5
+            "score": 26.5
           },
           "history": [
             {
@@ -3358,6 +3498,11 @@
               "date": "2026-12-15",
               "stars": 19782,
               "score": 28.5
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 19780,
+              "score": 26.5
             }
           ],
           "rank": 9,
@@ -3369,14 +3514,14 @@
           "repo": "atom/atom",
           "url": "https://github.com/atom/atom",
           "description": ":atom: The hackable text editor",
-          "stars": 60656,
+          "stars": 60654,
           "forks": 17136,
           "language": "JavaScript",
           "archived": true,
           "pushedAt": "2023-01-03T10:49:48Z",
           "stale": false,
-          "starsDelta": 0,
-          "deltaSince": "2026-12-14",
+          "starsDelta": -2,
+          "deltaSince": "2026-12-15",
           "prevRank": 10,
           "health": {
             "stale": false,
@@ -3387,16 +3532,16 @@
               "releases365": 0,
               "releasesCapped": false,
               "hasReleases": true,
-              "daysSinceRelease": 1743,
+              "daysSinceRelease": 1744,
               "issuesOpened": 0,
               "issuesClosed": 0,
               "issueCloseRate": null,
               "prsOpened": 0,
               "prsMerged": 0,
               "prMergeRate": null,
-              "window": "2026-08-17..2026-11-15",
-              "momentum": -0.9,
-              "momentumDays": 12
+              "window": "2026-08-18..2026-11-16",
+              "momentum": -1,
+              "momentumDays": 13
             },
             "pct": {
               "commits": 5.6,
@@ -3405,9 +3550,9 @@
               "prs": null,
               "cadence": 16.7,
               "recency": 22.2,
-              "momentum": 22.2
+              "momentum": 11.1
             },
-            "score": 13.1
+            "score": 10.7
           },
           "history": [
             {
@@ -3473,6 +3618,11 @@
               "date": "2026-12-15",
               "stars": 60656,
               "score": 13.1
+            },
+            {
+              "date": "2026-12-16",
+              "stars": 60654,
+              "score": 10.7
             }
           ],
           "rank": 10,
