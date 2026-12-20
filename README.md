@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://v0-github-leaderboard-repo.vercel.app"><img src="docs/board.svg" alt="LiveBenchmark board: the top five repos in each category by health score, and CPU inference speed, updated 2026-12-19 03:52 UTC" width="100%"></a>
+<a href="https://v0-github-leaderboard-repo.vercel.app"><img src="docs/board.svg" alt="LiveBenchmark board: the top five repos in each category by health score, and CPU inference speed, updated 2026-12-20 03:40 UTC" width="100%"></a>
 
 <a href="https://v0-github-leaderboard-repo.vercel.app"><img alt="Open the live board" src="https://img.shields.io/badge/live%20board-open-ffd21f?style=flat-square&labelColor=0b0c0e"></a>
 <a href="https://github.com/ManoharKonala/livebenchmark/actions/workflows/update-leaderboard.yml"><img alt="Daily update status" src="https://github.com/ManoharKonala/livebenchmark/actions/workflows/update-leaderboard.yml/badge.svg"></a>
@@ -26,23 +26,23 @@ Stars are shown, but they only measure popularity and are not part of any score.
 
 ## The boards
 
-<sub>Last updated 2026-12-19 03:52 UTC. Health is 0–100 relative to the other projects on the same board; weights: commits 20, contributors 15, issues closed 15, PRs merged 15, release cadence 10, release recency 10, momentum 15. Commits are from the last 90 days; issues and PRs were opened 30–120 days ago; releases are from the last 365 days.</sub>
+<sub>Last updated 2026-12-20 03:40 UTC. Health is 0–100 relative to the other projects on the same board; weights: commits 20, contributors 15, issues closed 15, PRs merged 15, release cadence 10, release recency 10, momentum 15. Commits are from the last 90 days; issues and PRs were opened 30–120 days ago; releases are from the last 365 days.</sub>
 
 <details open>
-<summary><b>→ LLM Libraries & Runtimes</b> · 10 repos · led by llama.cpp at 89</summary>
+<summary><b>→ LLM Libraries & Runtimes</b> · 10 repos · led by llama.cpp at 90</summary>
 
 | # | Move | Project | Health | Commits · Issues closed · PRs merged · Releases | Stars | Change | Last push |
 |--:|:--:|---|--:|--:|--:|--:|--:|
-| 1 | – | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br><sub>LLM inference in C/C++</sub> | **89** | 2,441 · 83% · 60% · 100+ | 139,783 | +141 | today |
-| 2 | ▲ 1 | **[LocalAI](https://github.com/mudler/LocalAI)**<br><sub>LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video -…</sub> | **77** | 4,684 · 75% · 65% · 55 | 50,957 | +21 | today |
-| 3 | ▼ 1 | **[Transformers](https://github.com/huggingface/transformers)**<br><sub>🤗 Transformers: the model-definition framework for state-of-the-art machine learning mod…</sub> | **76** | 1,437 · 86% · 55% · 56 | 169,989 | +8 | today |
-| 4 | – | **[vLLM](https://github.com/vllm-project/vllm)**<br><sub>A high-throughput and memory-efficient inference and serving engine for LLMs</sub> | **76** | 6,403 · 35% · 44% · 32 | 99,119 | +67 | today |
-| 5 | – | **[Ollama](https://github.com/ollama/ollama)**<br><sub>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…</sub> | **69** | 403 · 50% · 22% · 100+ | 190,660 | +115 | today |
-| 6 | – | **[Text Generation WebUI](https://github.com/oobabooga/textgen)**<br><sub>Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-comp…</sub> | **30** | 0 · 13% · 0% · 23 | 47,767 | -6 | 4 mo ago |
-| 7 | – | **[FastChat](https://github.com/lm-sys/FastChat)**<br><sub>An open platform for training, serving, and evaluating large language models. Release rep…</sub> | **26** | 0 · 20% · 0% · 0 | 39,552 | -2 | 7 mo ago |
-| 8 | – | **[GPT4All](https://github.com/nomic-ai/gpt4all)**<br><sub>GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.</sub> | **19** | 0 · 0% · 0% · 0 | 77,329 | +3 | 19 mo ago |
-| 9 | – | **[ChatGLM-6B](https://github.com/zai-org/ChatGLM-6B)**<br><sub>ChatGLM-6B: An Open Bilingual Dialogue Language Model \| 开源双语对话语言模型</sub> | **18** | 0 · 17% · 0% · 0 | 40,796 | -1 | 2 y ago |
-| 10 | – | **[Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca)**<br><sub>Code and documentation to train Stanford's Alpaca models, and generate the data.</sub> | **16** | 0 · 0% · – · 0 | 30,208 | -1 | 2 y ago |
+| 1 | – | **[llama.cpp](https://github.com/ggml-org/llama.cpp)**<br><sub>LLM inference in C/C++</sub> | **90** | 2,472 · 83% · 60% · 100+ | 139,907 | +124 | today |
+| 2 | – | **[LocalAI](https://github.com/mudler/LocalAI)**<br><sub>LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video -…</sub> | **76** | 4,686 · 76% · 65% · 55 | 50,983 | +26 | today |
+| 3 | – | **[Transformers](https://github.com/huggingface/transformers)**<br><sub>🤗 Transformers: the model-definition framework for state-of-the-art machine learning mod…</sub> | **76** | 1,438 · 86% · 55% · 56 | 170,035 | +46 | today |
+| 4 | – | **[vLLM](https://github.com/vllm-project/vllm)**<br><sub>A high-throughput and memory-efficient inference and serving engine for LLMs</sub> | **76** | 6,393 · 35% · 44% · 32 | 99,164 | +45 | today |
+| 5 | – | **[Ollama](https://github.com/ollama/ollama)**<br><sub>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and o…</sub> | **70** | 404 · 50% · 22% · 100+ | 190,782 | +122 | today |
+| 6 | – | **[Text Generation WebUI](https://github.com/oobabooga/textgen)**<br><sub>Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-comp…</sub> | **30** | 0 · 13% · 0% · 23 | 47,772 | +5 | 4 mo ago |
+| 7 | – | **[FastChat](https://github.com/lm-sys/FastChat)**<br><sub>An open platform for training, serving, and evaluating large language models. Release rep…</sub> | **25** | 0 · 20% · 0% · 0 | 39,552 | 0 | 7 mo ago |
+| 8 | – | **[GPT4All](https://github.com/nomic-ai/gpt4all)**<br><sub>GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use.</sub> | **21** | 0 · 0% · 0% · 0 | 77,335 | +6 | 19 mo ago |
+| 9 | – | **[ChatGLM-6B](https://github.com/zai-org/ChatGLM-6B)**<br><sub>ChatGLM-6B: An Open Bilingual Dialogue Language Model \| 开源双语对话语言模型</sub> | **18** | 0 · 17% · 0% · 0 | 40,795 | -1 | 2 y ago |
+| 10 | – | **[Stanford Alpaca](https://github.com/tatsu-lab/stanford_alpaca)**<br><sub>Code and documentation to train Stanford's Alpaca models, and generate the data.</sub> | **15** | 0 · 0% · – · 0 | 30,208 | 0 | 2 y ago |
 
 </details>
 
@@ -51,34 +51,34 @@ Stars are shown, but they only measure popularity and are not part of any score.
 
 | # | Move | Project | Health | Commits · Issues closed · PRs merged · Releases | Stars | Change | Last push |
 |--:|:--:|---|--:|--:|--:|--:|--:|
-| 1 | – | **[LangChain](https://github.com/langchain-ai/langchain)**<br><sub>The agent engineering platform.</sub> | **82** | 615 · 58% · 43% · 100+ | 150,934 | +7 | today |
-| 2 | ▲ 1 | **[CrewAI](https://github.com/crewAIInc/crewAI)**<br><sub>Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborativ…</sub> | **81** | 535 · 86% · 30% · 100+ | 62,030 | +28 | today |
-| 3 | ▼ 1 | **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**<br><sub>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use…</sub> | **80** | 2,124 · 72% · 75% · 52 | 188,609 | +20 | today |
-| 4 | – | **[LangGraph](https://github.com/langchain-ai/langgraph)**<br><sub>Build resilient agents.</sub> | **72** | 348 · 41% · 37% · 100+ | 46,500 | +29 | today |
-| 5 | – | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br><sub>Integrate cutting-edge LLM technology quickly and easily into your apps</sub> | **63** | 169 · 45% · 39% · 38 | 28,897 | +7 | today |
-| 6 | – | **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)**<br><sub>🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Program…</sub> | **34** | 0 · 68% · 0% · 0 | 71,796 | +9 | 11 mo ago |
-| 7 | – | **[AutoGen](https://github.com/microsoft/autogen)** <sub>`archived`</sub><br><sub>A programming framework for agentic AI</sub> | **34** | 3 · 13% · 0% · 0 | 62,007 | 0 | 36 d ago |
-| 8 | – | **[SuperAGI](https://github.com/TransformerOptimus/SuperAGI)**<br><sub><⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developer…</sub> | **17** | 0 · 0% · 0% · 0 | 17,761 | +1 | 23 mo ago |
-| 9 | – | **[BabyAGI](https://github.com/yoheinakajima/babyagi)** | **14** | 0 · 0% · 0% · 0 | 22,362 | -3 | 10 mo ago |
-| 10 | – | **[AgentGPT](https://github.com/reworkd/AgentGPT)** <sub>`archived`</sub><br><sub>🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.</sub> | **13** | 0 · – · – · 0 | 36,264 | -1 | 19 mo ago |
+| 1 | – | **[LangChain](https://github.com/langchain-ai/langchain)**<br><sub>The agent engineering platform.</sub> | **82** | 613 · 58% · 43% · 100+ | 150,970 | +36 | today |
+| 2 | – | **[CrewAI](https://github.com/crewAIInc/crewAI)**<br><sub>Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborativ…</sub> | **81** | 539 · 86% · 30% · 100+ | 62,060 | +30 | today |
+| 3 | – | **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)**<br><sub>AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use…</sub> | **78** | 2,119 · 70% · 75% · 52 | 188,628 | +19 | today |
+| 4 | – | **[LangGraph](https://github.com/langchain-ai/langgraph)**<br><sub>Build resilient agents.</sub> | **72** | 348 · 41% · 37% · 100+ | 46,529 | +29 | today |
+| 5 | – | **[Semantic Kernel](https://github.com/microsoft/semantic-kernel)**<br><sub>Integrate cutting-edge LLM technology quickly and easily into your apps</sub> | **63** | 169 · 44% · 38% · 38 | 28,898 | +1 | 1 d ago |
+| 6 | – | **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)**<br><sub>🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Program…</sub> | **36** | 0 · 74% · 0% · 0 | 71,814 | +18 | 11 mo ago |
+| 7 | – | **[AutoGen](https://github.com/microsoft/autogen)** <sub>`archived`</sub><br><sub>A programming framework for agentic AI</sub> | **34** | 3 · 13% · 0% · 0 | 62,009 | +2 | 37 d ago |
+| 8 | – | **[SuperAGI](https://github.com/TransformerOptimus/SuperAGI)**<br><sub><⚡️> SuperAGI - A dev-first open source autonomous AI agent framework. Enabling developer…</sub> | **17** | 0 · 0% · 0% · 0 | 17,764 | +3 | 23 mo ago |
+| 9 | – | **[BabyAGI](https://github.com/yoheinakajima/babyagi)** | **14** | 0 · 0% · 0% · 0 | 22,363 | +1 | 10 mo ago |
+| 10 | – | **[AgentGPT](https://github.com/reworkd/AgentGPT)** <sub>`archived`</sub><br><sub>🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.</sub> | **13** | 0 · – · – · 0 | 36,263 | -1 | 20 mo ago |
 
 </details>
 
 <details>
-<summary><b>→ IDEs & Code Editors</b> · 10 repos · led by Zed at 82</summary>
+<summary><b>→ IDEs & Code Editors</b> · 10 repos · led by Zed at 81</summary>
 
 | # | Move | Project | Health | Commits · Issues closed · PRs merged · Releases | Stars | Change | Last push |
 |--:|:--:|---|--:|--:|--:|--:|--:|
-| 1 | – | **[Zed](https://github.com/zed-industries/zed)**<br><sub>Code at the speed of thought – Zed is a high-performance, multiplayer code editor from th…</sub> | **82** | 1,286 · 58% · 60% · 100+ | 97,202 | +63 | today |
-| 2 | – | **[Neovim](https://github.com/neovim/neovim)**<br><sub>Vim-fork focused on extensibility and usability</sub> | **77** | 926 · 63% · 73% · 13 | 104,443 | +34 | today |
-| 3 | – | **[Visual Studio Code](https://github.com/microsoft/vscode)**<br><sub>Visual Studio Code</sub> | **71** | 8,555 · 64% · 73% · 72 | 194,535 | +42 | today |
-| 4 | – | **[Vim](https://github.com/vim/vim)**<br><sub>The official Vim repository</sub> | **49** | 577 · 85% · 0% · 0 | 41,444 | +22 | today |
-| 5 | – | **[Lapce](https://github.com/lapce/lapce)**<br><sub>Lightning-fast and Powerful Code Editor written in Rust</sub> | **47** | 273 · 14% · 38% · 2 | 39,239 | +7 | today |
-| 6 | – | **[Kakoune](https://github.com/mawww/kakoune)**<br><sub>mawww's experiment for a better code editor</sub> | **46** | 46 · 29% · 72% · 2 | 11,185 | +2 | 23 d ago |
-| 7 | – | **[Micro](https://github.com/micro-editor/micro)**<br><sub>A modern and intuitive terminal-based text editor</sub> | **42** | 34 · 40% · 30% · 1 | 30,127 | 0 | today |
-| 8 | – | **[Helix](https://github.com/helix-editor/helix)**<br><sub>A post-modern modal text editor.</sub> | **35** | 107 · 23% · 3% · 0 | 47,310 | +4 | 18 d ago |
-| 9 | – | **[Xi Editor](https://github.com/xi-editor/xi-editor)**<br><sub>A modern editor with a backend written in Rust.</sub> | **27** | 0 · 100% · – · 0 | 19,780 | -1 | 2 y ago |
-| 10 | – | **[Atom](https://github.com/atom/atom)** <sub>`archived`</sub><br><sub>:atom: The hackable text editor</sub> | **11** | 0 · – · – · 0 | 60,651 | -2 | 3 y ago |
+| 1 | – | **[Zed](https://github.com/zed-industries/zed)**<br><sub>Code at the speed of thought – Zed is a high-performance, multiplayer code editor from th…</sub> | **81** | 1,280 · 58% · 61% · 100+ | 97,264 | +62 | today |
+| 2 | – | **[Neovim](https://github.com/neovim/neovim)**<br><sub>Vim-fork focused on extensibility and usability</sub> | **76** | 927 · 62% · 73% · 13 | 104,484 | +41 | today |
+| 3 | – | **[Visual Studio Code](https://github.com/microsoft/vscode)**<br><sub>Visual Studio Code</sub> | **73** | 8,528 · 63% · 73% · 73 | 194,584 | +49 | today |
+| 4 | – | **[Vim](https://github.com/vim/vim)**<br><sub>The official Vim repository</sub> | **49** | 590 · 84% · 0% · 0 | 41,459 | +15 | today |
+| 5 | ▲ 1 | **[Kakoune](https://github.com/mawww/kakoune)**<br><sub>mawww's experiment for a better code editor</sub> | **48** | 59 · 27% · 72% · 2 | 11,184 | -1 | today |
+| 6 | ▼ 1 | **[Lapce](https://github.com/lapce/lapce)**<br><sub>Lightning-fast and Powerful Code Editor written in Rust</sub> | **47** | 276 · 14% · 38% · 2 | 39,250 | +11 | today |
+| 7 | – | **[Micro](https://github.com/micro-editor/micro)**<br><sub>A modern and intuitive terminal-based text editor</sub> | **40** | 31 · 42% · 31% · 1 | 30,132 | +5 | today |
+| 8 | – | **[Helix](https://github.com/helix-editor/helix)**<br><sub>A post-modern modal text editor.</sub> | **35** | 107 · 22% · 3% · 0 | 47,327 | +17 | 19 d ago |
+| 9 | – | **[Xi Editor](https://github.com/xi-editor/xi-editor)**<br><sub>A modern editor with a backend written in Rust.</sub> | **27** | 0 · 100% · – · 0 | 19,780 | 0 | 2 y ago |
+| 10 | – | **[Atom](https://github.com/atom/atom)** <sub>`archived`</sub><br><sub>:atom: The hackable text editor</sub> | **11** | 0 · – · – · 0 | 60,649 | -2 | 3 y ago |
 
 </details>
 
