@@ -86,33 +86,33 @@ Stars are shown, but they only measure popularity and are not part of any score.
 
 ### CPU inference
 
-Qwen2.5-0.5B-Instruct, the same prompt for every runtime, 128 new tokens, 4 threads. Medians of 5 runs; measured 2026-12-29 on Intel(R) Xeon(R) 6975P-C, 4 cores.
+Qwen2.5-0.5B-Instruct, the same prompt for every runtime, 128 new tokens, 4 threads. Medians of 5 runs; measured 2026-12-30 on Intel(R) Xeon(R) 6975P-C, 4 cores.
 
 | Runtime | Version | Model format | Tokens / s | Spread | First token | Peak memory |
 |---|---|---|--:|--:|--:|--:|
-| **Ollama** | `v0.40.26` | GGUF Q4_K_M | **38.8** | 37.3–39.1 | 160 ms | 653 MB |
-| **llama.cpp** | `b13793` | GGUF Q4_K_M | **38.2** | 37.7–38.4 | 174 ms | 667 MB |
-| **GPT4All** | `2.8.2` | GGUF Q4_K_M | **35.8** | 35.3–36.2 | 736 ms | 588 MB |
-| **Transformers** | `5.27.1` | safetensors, full precision (float32) | **13.9** | 13.8–13.9 | 168 ms | 2,402 MB |
+| **llama.cpp** | `b13810` | GGUF Q4_K_M | **40.2** | 39.2–40.4 | 173 ms | 667 MB |
+| **Ollama** | `v0.40.26` | GGUF Q4_K_M | **38.7** | 37.7–39.4 | 159 ms | 654 MB |
+| **GPT4All** | `2.8.2` | GGUF Q4_K_M | **36.2** | 36.1–36.6 | 734 ms | 588 MB |
+| **Transformers** | `5.27.1` | safetensors, full precision (float32) | **13.1** | 13–13.3 | 174 ms | 2,402 MB |
 
 ### Install and startup
 
-Latest release, fresh install (Python 3.11 with pip, or the official Linux build). Measured 2026-12-29 on AMD EPYC 9V74 80-Core Processor, 4 cores.
+Latest release, fresh install (Python 3.11 with pip, or the official Linux build). Measured 2026-12-30 on INTEL(R) XEON(R) PLATINUM 8573C, 4 cores.
 
 | Tool | Installs as | Version | Install size | Packages | Import / start time |
 |---|---|---|--:|--:|--:|
-| **AutoGen** | `pip install autogen-agentchat` | `0.7.5` | 35 MB | 11 | 37 ms |
-| **llama.cpp** | `llama-cli` | `b13793` | 61 MB | – | 7 ms |
-| **LangGraph** | `pip install langgraph` | `1.3.6` | 71 MB | 38 | 673 ms |
-| **LangChain** | `pip install langchain` | `1.7.1` | 73 MB | 39 | 948 ms |
-| **FastChat** | `pip install fschat` | `0.2.36` | 142 MB | 47 | 20 ms |
-| **GPT4All** | `pip install gpt4all` | `2.8.2` | 215 MB | 7 | 104 ms |
-| **Transformers** | `pip install transformers` | `5.27.1` | 264 MB | 33 | 551 ms |
-| **Semantic Kernel** | `pip install semantic-kernel` | `1.48.0` | 472 MB | 95 | 1,337 ms |
-| **CrewAI** | `pip install crewai` | `1.15.56` | 649 MB | 65 | 1,204 ms |
-| **BabyAGI** | `pip install babyagi` | `0.1.4` | 660 MB | 78 | 3,215 ms |
-| **Ollama** | `ollama` | `v0.40.26` | 2,632 MB | – | 26 ms |
-| **vLLM** | `pip install vllm` | `0.36.0` | 9,376 MB | 198 | 1,565 ms |
+| **AutoGen** | `pip install autogen-agentchat` | `0.7.5` | 35 MB | 11 | 39 ms |
+| **llama.cpp** | `llama-cli` | `b13810` | 61 MB | – | 6 ms |
+| **LangGraph** | `pip install langgraph` | `1.3.6` | 71 MB | 38 | 666 ms |
+| **LangChain** | `pip install langchain` | `1.7.1` | 73 MB | 39 | 880 ms |
+| **FastChat** | `pip install fschat` | `0.2.36` | 142 MB | 47 | 21 ms |
+| **GPT4All** | `pip install gpt4all` | `2.8.2` | 215 MB | 7 | 111 ms |
+| **Transformers** | `pip install transformers` | `5.27.1` | 264 MB | 33 | 635 ms |
+| **Semantic Kernel** | `pip install semantic-kernel` | `1.48.0` | 472 MB | 95 | 1,265 ms |
+| **CrewAI** | `pip install crewai` | `1.15.56` | 649 MB | 65 | 1,192 ms |
+| **BabyAGI** | `pip install babyagi` | `0.1.4` | 663 MB | 78 | 3,139 ms |
+| **Ollama** | `ollama` | `v0.40.26` | 2,632 MB | – | 27 ms |
+| **vLLM** | `pip install vllm` | `0.36.0` | 9,376 MB | 198 | 1,440 ms |
 | **MetaGPT** | `metagpt` | – | – | – | not measured: exit 1: error: subprocess-exited-with-error \| ModuleNotFoundError: No module na… |
 
 <details>
